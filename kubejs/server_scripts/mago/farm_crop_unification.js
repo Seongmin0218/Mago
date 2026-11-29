@@ -16,7 +16,53 @@
  */
 
 ServerEvents.recipes(event => {
+
+  // ==========================================
+  // CD -> ED 옥수수 통합
+  // ==========================================
+
+  // CD 옥수수 낱알을 생성하는 도마 레시피 제거
+  event.remove({ id: 'culturalrecipes:cutting/corn_kernels' })
+  event.remove({ id: 'culturalrecipes:cutting/wild_corn' })
+
+  // CD 옥수수 상자 제작 및 해체 제거
+  event.remove({ id: 'culturalrecipes:corn_cob_crate' })
+  event.remove({ id: 'culturalrecipes:from_crate/corn_cob' })
+
+  // 중복 옥수수 아이템 생성 레시피 제거
+  event.remove({ output: 'culturaldelights:corn_kernels' })
+  event.remove({ output: 'culturaldelights:corn_cob' })
+  event.remove({ output: 'culturaldelights:corn_cob_crate' })
+  event.remove({ output: 'culturaldelights:wild_corn' })
+
+  // 팝콘 제작 경로 충돌 방지
+  // CD: 화로
+  // ED: 훈연기, 모닥불
+  event.remove({
+    type: 'minecraft:smoking',
+    output: 'culturaldelights:popcorn'
+  })
+
+  event.remove({
+    type: 'minecraft:campfire_cooking',
+    output: 'culturaldelights:popcorn'
+  })
+
+  event.remove({
+    type: 'minecraft:smelting',
+    output: 'extradelight:popcorn'
+  })
+
+  // CD 옥수수 낱알을 요구하는 레시피에 공용 종자 태그 적용
+  // Tide's Delight Poke Bowl 및 CD Popcorn 포함
+  event.replaceInput(
+    {},
+    'culturaldelights:corn_kernels',
+    '#c:seeds/corn'
+  )
+
   const REPLACEMENTS = [
+    ['culturaldelights:corn_cob', 'extradelight:corn_on_cob'],
     ['kaleidoscope_cookery:tomato', 'farmersdelight:tomato'],
     ['kaleidoscope_cookery:tomato_seed', 'farmersdelight:tomato_seeds'],
 
@@ -72,6 +118,21 @@ ServerEvents.recipes(event => {
 })
 
 ServerEvents.tags('item', event => {
+
+  // ==========================================
+  // ED 대표 옥수수 태그 통합
+  // ==========================================
+
+  event.remove('c:crops/corn', 'culturaldelights:corn_cob')
+  event.add('c:crops/corn', 'extradelight:corn_on_cob')
+
+  event.remove('c:seeds/corn', 'culturaldelights:corn_kernels')
+  event.add('c:seeds/corn', 'extradelight:corn_seeds')
+
+  // 두 팝콘 모두 ED 카라멜 팝콘의 재료로 사용 가능
+  event.add('c:popcorn', 'culturaldelights:popcorn')
+  event.add('c:foods/popcorn', 'culturaldelights:popcorn')
+
   // ED 칠리 가공
   event.add('c:crops/chili', 'kaleidoscope_cookery:red_chili')
   event.add('c:crops/chili', 'kaleidoscope_cookery:green_chili')
@@ -102,6 +163,13 @@ ServerEvents.tags('item', event => {
 // 아이템 등록 자체를 삭제하거나 기존 월드를 변환하지 않는다.
 RecipeViewerEvents.removeEntries('item', event => {
   const RETIRED = [
+
+    // CD 중복 옥수수
+    'culturaldelights:corn_kernels',
+    'culturaldelights:corn_cob',
+    'culturaldelights:corn_cob_crate',
+    'culturaldelights:wild_corn',
+
     'kaleidoscope_cookery:tomato',
     'kaleidoscope_cookery:tomato_seed',
 
