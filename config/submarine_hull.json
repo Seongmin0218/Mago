@@ -269,14 +269,6 @@
     "maxWaterDepth": 89,
     "implosionChance": 0.23040898
   },
-  "aerostarcomp:dimensional_drive": {
-    "maxWaterDepth": 80,
-    "implosionChance": 0.2890562
-  },
-  "aerostarcomp:orbital_physics_assembler": {
-    "maxWaterDepth": 41,
-    "implosionChance": 0.39013878
-  },
   "aeroworks:gyroscope": {
     "maxWaterDepth": 85,
     "implosionChance": 0.25540897
@@ -33156,6 +33148,10 @@
   "lootr:trophy": {
     "maxWaterDepth": 194,
     "implosionChance": 0.05
+  },
+  "magoaddon:fertilizer_mixer": {
+    "maxWaterDepth": 89,
+    "implosionChance": 0.23040898
   },
   "mca:cobblestone_slanted_headstone": {
     "maxWaterDepth": 72,
