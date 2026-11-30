@@ -18,6 +18,103 @@
 ServerEvents.recipes(event => {
 
   // ==========================================
+  // CD -> ED 민트 및 레몬 통합
+  // ==========================================
+
+  // CD 레몬 상자 제작 및 해체 제거
+  event.remove({
+    id: 'culturaldelights:lemon_crate'
+  })
+
+  event.remove({
+    id: 'culturaldelights:lemon'
+  })
+
+  // 중복 농산물 생산 레시피 제거
+  event.remove({
+    output: 'culturaldelights:lemon'
+  })
+
+  event.remove({
+    output: 'culturaldelights:lemon_crate'
+  })
+
+  event.remove({
+    output: 'culturaldelights:lemon_sapling'
+  })
+
+  event.remove({
+    output: 'culturaldelights:mint'
+  })
+
+  // 기존 음식의 재료 호환
+  event.replaceInput(
+    {},
+    'culturaldelights:mint',
+    'extradelight:mint'
+  )
+
+  event.replaceInput(
+    {},
+    'culturaldelights:lemon',
+    'extradelight:lemon'
+  )
+
+  event.replaceInput(
+    {},
+    'culturaldelights:lemon_crate',
+    'extradelight:lemon_crate_item'
+  )
+
+  // ------------------------------------------
+  // CD Mojito
+  // 커스텀 Aging 레시피 명시적 재등록
+  // ------------------------------------------
+
+  event.remove({
+    id: 'culturaldelights:aging/chilling/mojito'
+  })
+
+  event.custom({
+    type: 'culturaldelights:aging',
+
+    cooktime: 200,
+
+    ingredients: [
+      {
+        item: 'culturaldelights:rum'
+      },
+      {
+        item: 'extradelight:mint'
+      },
+      {
+        item: 'minecraft:ice'
+      },
+      {
+        item: 'minecraft:sugar'
+      },
+      {
+        tag: 'c:fruits/lemon'
+      },
+      {
+        tag: 'c:fruits/lemon'
+      }
+    ],
+
+    temperature: 'cold',
+
+    container: {
+      item: 'minecraft:glass_bottle'
+    },
+
+    result: {
+      id: 'culturaldelights:mojito',
+      count: 1
+    }
+
+  }).id('culturaldelights:aging/chilling/mojito')
+
+  // ==========================================
   // CD -> ED 옥수수 통합
   // ==========================================
 
@@ -34,24 +131,6 @@ ServerEvents.recipes(event => {
   event.remove({ output: 'culturaldelights:corn_cob' })
   event.remove({ output: 'culturaldelights:corn_cob_crate' })
   event.remove({ output: 'culturaldelights:wild_corn' })
-
-  // 팝콘 제작 경로 충돌 방지
-  // CD: 화로
-  // ED: 훈연기, 모닥불
-  event.remove({
-    type: 'minecraft:smoking',
-    output: 'culturaldelights:popcorn'
-  })
-
-  event.remove({
-    type: 'minecraft:campfire_cooking',
-    output: 'culturaldelights:popcorn'
-  })
-
-  event.remove({
-    type: 'minecraft:smelting',
-    output: 'extradelight:popcorn'
-  })
 
   // CD 옥수수 낱알을 요구하는 레시피에 공용 종자 태그 적용
   // Tide's Delight Poke Bowl 및 CD Popcorn 포함
@@ -129,18 +208,68 @@ ServerEvents.tags('item', event => {
   event.remove('c:seeds/corn', 'culturaldelights:corn_kernels')
   event.add('c:seeds/corn', 'extradelight:corn_seeds')
 
-  // 두 팝콘 모두 ED 카라멜 팝콘의 재료로 사용 가능
-  event.add('c:popcorn', 'culturaldelights:popcorn')
-  event.add('c:foods/popcorn', 'culturaldelights:popcorn')
-
   // ED 칠리 가공
   event.add('c:crops/chili', 'kaleidoscope_cookery:red_chili')
   event.add('c:crops/chili', 'kaleidoscope_cookery:green_chili')
   event.remove('c:crops/chili', 'extradelight:chili')
 
-  // FDL 레몬 가공
-  event.add('c:foods/fruits/lemon', 'extradelight:lemon')
-  event.remove('c:foods/fruits/lemon', 'fruitsdelight:lemon')
+  // ==========================================
+  // ED 대표 레몬 및 민트 태그 통합
+  // ==========================================
+
+  const LEMON_TAGS = [
+    'c:foods/fruits/lemon',
+    'c:fruits/lemon',
+    'c:crops/lemon',
+    'c:foods/fruit'
+  ]
+
+  LEMON_TAGS.forEach(tag => {
+
+    event.remove(
+      tag,
+      'culturaldelights:lemon'
+    )
+
+    event.remove(
+      tag,
+      'fruitsdelight:lemon'
+    )
+
+    event.add(
+      tag,
+      'extradelight:lemon'
+    )
+
+  })
+
+  // 레몬 저장 상자
+  event.remove(
+    'c:storage_blocks/lemon',
+    'culturaldelights:lemon_crate'
+  )
+
+  event.add(
+    'c:storage_blocks/lemon',
+    'extradelight:lemon_crate_item'
+  )
+
+  // 민트 식재료
+  event.remove(
+    'c:mint',
+    'culturaldelights:mint'
+  )
+
+  event.add(
+    'c:mint',
+    'extradelight:mint'
+  )
+
+  // CD 레몬 묘목 제거
+  event.remove(
+    'minecraft:saplings',
+    'culturaldelights:lemon_sapling'
+  )
 
   // FDL 블루베리 가공
   event.add('c:foods/fruits/blueberry', 'biomeswevegone:blueberries')
@@ -163,6 +292,16 @@ ServerEvents.tags('item', event => {
 // 아이템 등록 자체를 삭제하거나 기존 월드를 변환하지 않는다.
 RecipeViewerEvents.removeEntries('item', event => {
   const RETIRED = [
+
+    // CD 중복 민트
+    'culturaldelights:mint',
+
+    // CD 중복 레몬 및 재배 블록
+    'culturaldelights:lemon',
+    'culturaldelights:lemon_crate',
+    'culturaldelights:lemon_sapling',
+    'culturaldelights:lemon_leaves',
+    'culturaldelights:fruiting_lemon_leaves',
 
     // CD 중복 옥수수
     'culturaldelights:corn_kernels',
