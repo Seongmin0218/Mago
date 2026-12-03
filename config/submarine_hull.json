@@ -285,6 +285,1414 @@
     "maxWaterDepth": 85,
     "implosionChance": 0.25540897
   },
+  "alexscaves:abyssal_altar": {
+    "maxWaterDepth": 83,
+    "implosionChance": 0.23521048
+  },
+  "alexscaves:abyssmarine": {
+    "maxWaterDepth": 108,
+    "implosionChance": 0.08181743
+  },
+  "alexscaves:abyssmarine_brick_slab": {
+    "maxWaterDepth": 108,
+    "implosionChance": 0.08181743
+  },
+  "alexscaves:abyssmarine_brick_stairs": {
+    "maxWaterDepth": 108,
+    "implosionChance": 0.08181743
+  },
+  "alexscaves:abyssmarine_brick_wall": {
+    "maxWaterDepth": 108,
+    "implosionChance": 0.08181743
+  },
+  "alexscaves:abyssmarine_bricks": {
+    "maxWaterDepth": 108,
+    "implosionChance": 0.08181743
+  },
+  "alexscaves:abyssmarine_pillar": {
+    "maxWaterDepth": 108,
+    "implosionChance": 0.08181743
+  },
+  "alexscaves:abyssmarine_slab": {
+    "maxWaterDepth": 108,
+    "implosionChance": 0.08181743
+  },
+  "alexscaves:abyssmarine_stairs": {
+    "maxWaterDepth": 108,
+    "implosionChance": 0.08181743
+  },
+  "alexscaves:abyssmarine_tiles": {
+    "maxWaterDepth": 108,
+    "implosionChance": 0.08181743
+  },
+  "alexscaves:abyssmarine_wall": {
+    "maxWaterDepth": 108,
+    "implosionChance": 0.08181743
+  },
+  "alexscaves:acid": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "alexscaves:acidic_radrock": {
+    "maxWaterDepth": 55,
+    "implosionChance": 0.26705584
+  },
+  "alexscaves:amber": {
+    "maxWaterDepth": 30,
+    "implosionChance": 0.47513878
+  },
+  "alexscaves:amber_monolith": {
+    "maxWaterDepth": 64,
+    "implosionChance": 0.19350506
+  },
+  "alexscaves:ambersol": {
+    "maxWaterDepth": 62,
+    "implosionChance": 0.21021047
+  },
+  "alexscaves:ambersol_light": {
+    "maxWaterDepth": 267,
+    "implosionChance": 0.05
+  },
+  "alexscaves:ancient_leaves": {
+    "maxWaterDepth": 18,
+    "implosionChance": 0.57176787
+  },
+  "alexscaves:ancient_sapling": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "alexscaves:archaic_vine": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "alexscaves:archaic_vine_plant": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "alexscaves:atlatitan_egg": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.5344535
+  },
+  "alexscaves:azure_magnet": {
+    "maxWaterDepth": 70,
+    "implosionChance": 0.14350507
+  },
+  "alexscaves:azure_neodymium_node": {
+    "maxWaterDepth": 50,
+    "implosionChance": 0.30540898
+  },
+  "alexscaves:azure_neodymium_pillar": {
+    "maxWaterDepth": 50,
+    "implosionChance": 0.30540898
+  },
+  "alexscaves:baleen_bone": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.39013878
+  },
+  "alexscaves:beholder": {
+    "maxWaterDepth": 52,
+    "implosionChance": 0.29350507
+  },
+  "alexscaves:bioluminescent_torch": {
+    "maxWaterDepth": 20,
+    "implosionChance": 0.6
+  },
+  "alexscaves:bioluminescent_wall_torch": {
+    "maxWaterDepth": 20,
+    "implosionChance": 0.6
+  },
+  "alexscaves:block_of_azure_neodymium": {
+    "maxWaterDepth": 65,
+    "implosionChance": 0.18521047
+  },
+  "alexscaves:block_of_chiseled_chocolate": {
+    "maxWaterDepth": 34,
+    "implosionChance": 0.44013876
+  },
+  "alexscaves:block_of_chocolate": {
+    "maxWaterDepth": 34,
+    "implosionChance": 0.44013876
+  },
+  "alexscaves:block_of_chocolate_frosting": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.4806853
+  },
+  "alexscaves:block_of_frosted_chocolate": {
+    "maxWaterDepth": 34,
+    "implosionChance": 0.44013876
+  },
+  "alexscaves:block_of_frosting": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.4806853
+  },
+  "alexscaves:block_of_pearl": {
+    "maxWaterDepth": 54,
+    "implosionChance": 0.27459225
+  },
+  "alexscaves:block_of_polished_chocolate": {
+    "maxWaterDepth": 34,
+    "implosionChance": 0.44013876
+  },
+  "alexscaves:block_of_scarlet_neodymium": {
+    "maxWaterDepth": 65,
+    "implosionChance": 0.18521047
+  },
+  "alexscaves:block_of_uranium": {
+    "maxWaterDepth": 54,
+    "implosionChance": 0.27459225
+  },
+  "alexscaves:block_of_vanilla_frosting": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.4806853
+  },
+  "alexscaves:bone_nodule": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.39013878
+  },
+  "alexscaves:bone_ribs": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.39013878
+  },
+  "alexscaves:bone_worms": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "alexscaves:cake_layer": {
+    "maxWaterDepth": 32,
+    "implosionChance": 0.4556853
+  },
+  "alexscaves:candy_cane": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "alexscaves:candy_cane_block": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "alexscaves:candy_cane_pole": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "alexscaves:carmine_froglight": {
+    "maxWaterDepth": 20,
+    "implosionChance": 0.55876356
+  },
+  "alexscaves:cave_painting_ambersol": {
+    "maxWaterDepth": 43,
+    "implosionChance": 0.3695252
+  },
+  "alexscaves:cave_painting_dark": {
+    "maxWaterDepth": 43,
+    "implosionChance": 0.3695252
+  },
+  "alexscaves:cave_painting_dino_nuggets": {
+    "maxWaterDepth": 43,
+    "implosionChance": 0.3695252
+  },
+  "alexscaves:cave_painting_enderman": {
+    "maxWaterDepth": 43,
+    "implosionChance": 0.3695252
+  },
+  "alexscaves:cave_painting_footprint": {
+    "maxWaterDepth": 43,
+    "implosionChance": 0.3695252
+  },
+  "alexscaves:cave_painting_footprints": {
+    "maxWaterDepth": 43,
+    "implosionChance": 0.3695252
+  },
+  "alexscaves:cave_painting_grottoceratops": {
+    "maxWaterDepth": 43,
+    "implosionChance": 0.3695252
+  },
+  "alexscaves:cave_painting_grottoceratops_friend": {
+    "maxWaterDepth": 43,
+    "implosionChance": 0.3695252
+  },
+  "alexscaves:cave_painting_mystery_1": {
+    "maxWaterDepth": 43,
+    "implosionChance": 0.3695252
+  },
+  "alexscaves:cave_painting_mystery_2": {
+    "maxWaterDepth": 43,
+    "implosionChance": 0.3695252
+  },
+  "alexscaves:cave_painting_mystery_3": {
+    "maxWaterDepth": 43,
+    "implosionChance": 0.3695252
+  },
+  "alexscaves:cave_painting_mystery_4": {
+    "maxWaterDepth": 43,
+    "implosionChance": 0.3695252
+  },
+  "alexscaves:cave_painting_mystery_5": {
+    "maxWaterDepth": 43,
+    "implosionChance": 0.3695252
+  },
+  "alexscaves:cave_painting_mystery_6": {
+    "maxWaterDepth": 43,
+    "implosionChance": 0.3695252
+  },
+  "alexscaves:cave_painting_mystery_7": {
+    "maxWaterDepth": 43,
+    "implosionChance": 0.3695252
+  },
+  "alexscaves:cave_painting_mystery_8": {
+    "maxWaterDepth": 43,
+    "implosionChance": 0.3695252
+  },
+  "alexscaves:cave_painting_mystery_9": {
+    "maxWaterDepth": 43,
+    "implosionChance": 0.3695252
+  },
+  "alexscaves:cave_painting_pewen": {
+    "maxWaterDepth": 43,
+    "implosionChance": 0.3695252
+  },
+  "alexscaves:cave_painting_portal": {
+    "maxWaterDepth": 43,
+    "implosionChance": 0.3695252
+  },
+  "alexscaves:cave_painting_relicheirus": {
+    "maxWaterDepth": 43,
+    "implosionChance": 0.3695252
+  },
+  "alexscaves:cave_painting_relicheirus_slash": {
+    "maxWaterDepth": 43,
+    "implosionChance": 0.3695252
+  },
+  "alexscaves:cave_painting_subterranodon": {
+    "maxWaterDepth": 43,
+    "implosionChance": 0.3695252
+  },
+  "alexscaves:cave_painting_subterranodon_ride": {
+    "maxWaterDepth": 43,
+    "implosionChance": 0.3695252
+  },
+  "alexscaves:cave_painting_tree_stars": {
+    "maxWaterDepth": 43,
+    "implosionChance": 0.3695252
+  },
+  "alexscaves:cave_painting_tremorsaurus": {
+    "maxWaterDepth": 43,
+    "implosionChance": 0.3695252
+  },
+  "alexscaves:cave_painting_tremorsaurus_friend": {
+    "maxWaterDepth": 43,
+    "implosionChance": 0.3695252
+  },
+  "alexscaves:cave_painting_trilocaris": {
+    "maxWaterDepth": 43,
+    "implosionChance": 0.3695252
+  },
+  "alexscaves:cave_painting_vallumraptor_chest": {
+    "maxWaterDepth": 43,
+    "implosionChance": 0.3695252
+  },
+  "alexscaves:cave_painting_vallumraptor_friend": {
+    "maxWaterDepth": 43,
+    "implosionChance": 0.3695252
+  },
+  "alexscaves:chiseled_candy_cane_block": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "alexscaves:chocolate_ice_cream": {
+    "maxWaterDepth": 50,
+    "implosionChance": 0.31137055
+  },
+  "alexscaves:cinder_block": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.05
+  },
+  "alexscaves:cinder_block_slab": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.05
+  },
+  "alexscaves:cinder_block_stairs": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.05
+  },
+  "alexscaves:cinder_block_wall": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.05
+  },
+  "alexscaves:confection_oven": {
+    "maxWaterDepth": 52,
+    "implosionChance": 0.43337092
+  },
+  "alexscaves:conversion_crucible": {
+    "maxWaterDepth": 111,
+    "implosionChance": 0.09350506
+  },
+  "alexscaves:cooked_dinosaur_chop": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.4806853
+  },
+  "alexscaves:cookie_block": {
+    "maxWaterDepth": 35,
+    "implosionChance": 0.43337092
+  },
+  "alexscaves:copper_valve": {
+    "maxWaterDepth": 95,
+    "implosionChance": 0.19350506
+  },
+  "alexscaves:coprolith": {
+    "maxWaterDepth": 45,
+    "implosionChance": 0.3515562
+  },
+  "alexscaves:coprolith_coal_ore": {
+    "maxWaterDepth": 50,
+    "implosionChance": 0.31137055
+  },
+  "alexscaves:coprolith_slab": {
+    "maxWaterDepth": 45,
+    "implosionChance": 0.3515562
+  },
+  "alexscaves:coprolith_stairs": {
+    "maxWaterDepth": 45,
+    "implosionChance": 0.3515562
+  },
+  "alexscaves:coprolith_wall": {
+    "maxWaterDepth": 45,
+    "implosionChance": 0.3515562
+  },
+  "alexscaves:curly_fern": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "alexscaves:cycad": {
+    "maxWaterDepth": 36,
+    "implosionChance": 0.44013876
+  },
+  "alexscaves:depth_glass": {
+    "maxWaterDepth": 25,
+    "implosionChance": 0.57176787
+  },
+  "alexscaves:dinosaur_chop": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.4806853
+  },
+  "alexscaves:dough_block": {
+    "maxWaterDepth": 32,
+    "implosionChance": 0.45837092
+  },
+  "alexscaves:drain": {
+    "maxWaterDepth": 114,
+    "implosionChance": 0.07274113
+  },
+  "alexscaves:dusk_anemone": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "alexscaves:energized_galena_azure": {
+    "maxWaterDepth": 87,
+    "implosionChance": 0.21021047
+  },
+  "alexscaves:energized_galena_neutral": {
+    "maxWaterDepth": 87,
+    "implosionChance": 0.21021047
+  },
+  "alexscaves:energized_galena_scarlet": {
+    "maxWaterDepth": 87,
+    "implosionChance": 0.21021047
+  },
+  "alexscaves:enigmatic_engine": {
+    "maxWaterDepth": 119,
+    "implosionChance": 0.05
+  },
+  "alexscaves:fern_thatch": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.5344535
+  },
+  "alexscaves:fiddlehead": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "alexscaves:fissure_primal_magma": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.5344535
+  },
+  "alexscaves:flood_basalt": {
+    "maxWaterDepth": 88,
+    "implosionChance": 0.05
+  },
+  "alexscaves:flytrap": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "alexscaves:forsaken_idol": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.39013878
+  },
+  "alexscaves:frosted_gingerbread_block": {
+    "maxWaterDepth": 32,
+    "implosionChance": 0.45837092
+  },
+  "alexscaves:frosted_gingerbread_brick_slab": {
+    "maxWaterDepth": 32,
+    "implosionChance": 0.45837092
+  },
+  "alexscaves:frosted_gingerbread_brick_stairs": {
+    "maxWaterDepth": 32,
+    "implosionChance": 0.45837092
+  },
+  "alexscaves:frosted_gingerbread_brick_wall": {
+    "maxWaterDepth": 32,
+    "implosionChance": 0.45837092
+  },
+  "alexscaves:frosted_gingerbread_bricks": {
+    "maxWaterDepth": 32,
+    "implosionChance": 0.45837092
+  },
+  "alexscaves:frosted_gingerbread_door": {
+    "maxWaterDepth": 32,
+    "implosionChance": 0.45837092
+  },
+  "alexscaves:frosted_gingerbread_slab": {
+    "maxWaterDepth": 32,
+    "implosionChance": 0.45837092
+  },
+  "alexscaves:frosted_gingerbread_stairs": {
+    "maxWaterDepth": 32,
+    "implosionChance": 0.45837092
+  },
+  "alexscaves:frosted_gingerbread_wall": {
+    "maxWaterDepth": 32,
+    "implosionChance": 0.45837092
+  },
+  "alexscaves:frostmint": {
+    "maxWaterDepth": 48,
+    "implosionChance": 0.45837092
+  },
+  "alexscaves:galena": {
+    "maxWaterDepth": 91,
+    "implosionChance": 0.18521047
+  },
+  "alexscaves:galena_brick_slab": {
+    "maxWaterDepth": 91,
+    "implosionChance": 0.18521047
+  },
+  "alexscaves:galena_brick_stairs": {
+    "maxWaterDepth": 91,
+    "implosionChance": 0.18521047
+  },
+  "alexscaves:galena_brick_wall": {
+    "maxWaterDepth": 91,
+    "implosionChance": 0.18521047
+  },
+  "alexscaves:galena_bricks": {
+    "maxWaterDepth": 91,
+    "implosionChance": 0.18521047
+  },
+  "alexscaves:galena_iron_ore": {
+    "maxWaterDepth": 71,
+    "implosionChance": 0.31137055
+  },
+  "alexscaves:galena_pillar": {
+    "maxWaterDepth": 91,
+    "implosionChance": 0.18521047
+  },
+  "alexscaves:galena_slab": {
+    "maxWaterDepth": 91,
+    "implosionChance": 0.18521047
+  },
+  "alexscaves:galena_spire": {
+    "maxWaterDepth": 52,
+    "implosionChance": 0.43337092
+  },
+  "alexscaves:galena_stairs": {
+    "maxWaterDepth": 91,
+    "implosionChance": 0.18521047
+  },
+  "alexscaves:galena_wall": {
+    "maxWaterDepth": 91,
+    "implosionChance": 0.18521047
+  },
+  "alexscaves:geothermal_vent": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.32082406
+  },
+  "alexscaves:geothermal_vent_medium": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.32082406
+  },
+  "alexscaves:geothermal_vent_thin": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.32082406
+  },
+  "alexscaves:giant_sweetberry": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.4806853
+  },
+  "alexscaves:gingerbarrel": {
+    "maxWaterDepth": 35,
+    "implosionChance": 0.43337092
+  },
+  "alexscaves:gingerbread_block": {
+    "maxWaterDepth": 32,
+    "implosionChance": 0.45837092
+  },
+  "alexscaves:gingerbread_brick_slab": {
+    "maxWaterDepth": 32,
+    "implosionChance": 0.45837092
+  },
+  "alexscaves:gingerbread_brick_stairs": {
+    "maxWaterDepth": 32,
+    "implosionChance": 0.45837092
+  },
+  "alexscaves:gingerbread_brick_wall": {
+    "maxWaterDepth": 32,
+    "implosionChance": 0.45837092
+  },
+  "alexscaves:gingerbread_bricks": {
+    "maxWaterDepth": 32,
+    "implosionChance": 0.45837092
+  },
+  "alexscaves:gingerbread_door": {
+    "maxWaterDepth": 32,
+    "implosionChance": 0.45837092
+  },
+  "alexscaves:gingerbread_slab": {
+    "maxWaterDepth": 32,
+    "implosionChance": 0.45837092
+  },
+  "alexscaves:gingerbread_stairs": {
+    "maxWaterDepth": 32,
+    "implosionChance": 0.45837092
+  },
+  "alexscaves:gingerbread_wall": {
+    "maxWaterDepth": 32,
+    "implosionChance": 0.45837092
+  },
+  "alexscaves:gobthumper": {
+    "maxWaterDepth": 52,
+    "implosionChance": 0.29350507
+  },
+  "alexscaves:grottoceratops_egg": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.5344535
+  },
+  "alexscaves:guano_block": {
+    "maxWaterDepth": 20,
+    "implosionChance": 0.55876356
+  },
+  "alexscaves:guano_layer": {
+    "maxWaterDepth": 20,
+    "implosionChance": 0.55876356
+  },
+  "alexscaves:guanostone": {
+    "maxWaterDepth": 36,
+    "implosionChance": 0.42513877
+  },
+  "alexscaves:guanostone_brick_slab": {
+    "maxWaterDepth": 36,
+    "implosionChance": 0.42513877
+  },
+  "alexscaves:guanostone_brick_stairs": {
+    "maxWaterDepth": 36,
+    "implosionChance": 0.42513877
+  },
+  "alexscaves:guanostone_brick_wall": {
+    "maxWaterDepth": 36,
+    "implosionChance": 0.42513877
+  },
+  "alexscaves:guanostone_bricks": {
+    "maxWaterDepth": 36,
+    "implosionChance": 0.42513877
+  },
+  "alexscaves:guanostone_chiseled": {
+    "maxWaterDepth": 36,
+    "implosionChance": 0.42513877
+  },
+  "alexscaves:guanostone_redstone_ore": {
+    "maxWaterDepth": 50,
+    "implosionChance": 0.31137055
+  },
+  "alexscaves:guanostone_slab": {
+    "maxWaterDepth": 36,
+    "implosionChance": 0.42513877
+  },
+  "alexscaves:guanostone_stairs": {
+    "maxWaterDepth": 36,
+    "implosionChance": 0.42513877
+  },
+  "alexscaves:guanostone_tiles": {
+    "maxWaterDepth": 36,
+    "implosionChance": 0.42513877
+  },
+  "alexscaves:guanostone_wall": {
+    "maxWaterDepth": 36,
+    "implosionChance": 0.42513877
+  },
+  "alexscaves:gummy_ring_blue": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.39013878
+  },
+  "alexscaves:gummy_ring_green": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.39013878
+  },
+  "alexscaves:gummy_ring_pink": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.39013878
+  },
+  "alexscaves:gummy_ring_red": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.39013878
+  },
+  "alexscaves:gummy_ring_yellow": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.39013878
+  },
+  "alexscaves:hazmat_block": {
+    "maxWaterDepth": 67,
+    "implosionChance": 0.16850506
+  },
+  "alexscaves:hazmat_skull_block": {
+    "maxWaterDepth": 67,
+    "implosionChance": 0.16850506
+  },
+  "alexscaves:hazmat_warning_block": {
+    "maxWaterDepth": 67,
+    "implosionChance": 0.16850506
+  },
+  "alexscaves:heart_of_iron": {
+    "maxWaterDepth": 88,
+    "implosionChance": 0.23905621
+  },
+  "alexscaves:hollow_bone": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.39013878
+  },
+  "alexscaves:hologram_projector": {
+    "maxWaterDepth": 67,
+    "implosionChance": 0.37082404
+  },
+  "alexscaves:large_peppermint": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.39013878
+  },
+  "alexscaves:licoroot": {
+    "maxWaterDepth": 34,
+    "implosionChance": 0.45837092
+  },
+  "alexscaves:licoroot_sprout": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "alexscaves:licoroot_vine": {
+    "maxWaterDepth": 20,
+    "implosionChance": 0.6
+  },
+  "alexscaves:limestone": {
+    "maxWaterDepth": 43,
+    "implosionChance": 0.3695252
+  },
+  "alexscaves:limestone_chiseled": {
+    "maxWaterDepth": 43,
+    "implosionChance": 0.3695252
+  },
+  "alexscaves:limestone_pillar": {
+    "maxWaterDepth": 43,
+    "implosionChance": 0.3695252
+  },
+  "alexscaves:limestone_slab": {
+    "maxWaterDepth": 43,
+    "implosionChance": 0.3695252
+  },
+  "alexscaves:limestone_stairs": {
+    "maxWaterDepth": 43,
+    "implosionChance": 0.3695252
+  },
+  "alexscaves:limestone_wall": {
+    "maxWaterDepth": 43,
+    "implosionChance": 0.3695252
+  },
+  "alexscaves:lollipop_bunch": {
+    "maxWaterDepth": 25,
+    "implosionChance": 0.6
+  },
+  "alexscaves:magnetic_activator": {
+    "maxWaterDepth": 78,
+    "implosionChance": 0.07274113
+  },
+  "alexscaves:magnetic_levitation_rail": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.5119372
+  },
+  "alexscaves:magnetic_light": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.5344535
+  },
+  "alexscaves:metal_barrel": {
+    "maxWaterDepth": 54,
+    "implosionChance": 0.27459225
+  },
+  "alexscaves:metal_rebar": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.39013878
+  },
+  "alexscaves:metal_scaffolding": {
+    "maxWaterDepth": 78,
+    "implosionChance": 0.07274113
+  },
+  "alexscaves:metal_swarf": {
+    "maxWaterDepth": 24,
+    "implosionChance": 0.52299964
+  },
+  "alexscaves:midnight_anemone": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "alexscaves:moth_ball": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.5344535
+  },
+  "alexscaves:muck": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.5344535
+  },
+  "alexscaves:mussel": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.4806853
+  },
+  "alexscaves:nuclear_bomb": {
+    "maxWaterDepth": 146,
+    "implosionChance": 0.05
+  },
+  "alexscaves:nuclear_furnace": {
+    "maxWaterDepth": 128,
+    "implosionChance": 0.05
+  },
+  "alexscaves:nuclear_furnace_component": {
+    "maxWaterDepth": 128,
+    "implosionChance": 0.05
+  },
+  "alexscaves:nuclear_siren": {
+    "maxWaterDepth": 88,
+    "implosionChance": 0.23905621
+  },
+  "alexscaves:packed_galena": {
+    "maxWaterDepth": 91,
+    "implosionChance": 0.18521047
+  },
+  "alexscaves:peering_coprolith": {
+    "maxWaterDepth": 45,
+    "implosionChance": 0.3515562
+  },
+  "alexscaves:pewen_branch": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.4806853
+  },
+  "alexscaves:pewen_button": {
+    "maxWaterDepth": 27,
+    "implosionChance": 0.5344535
+  },
+  "alexscaves:pewen_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "alexscaves:pewen_fence": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "alexscaves:pewen_fence_gate": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "alexscaves:pewen_hanging_sign": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.4806853
+  },
+  "alexscaves:pewen_log": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.39013878
+  },
+  "alexscaves:pewen_pines": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "alexscaves:pewen_planks": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "alexscaves:pewen_pressure_plate": {
+    "maxWaterDepth": 27,
+    "implosionChance": 0.5344535
+  },
+  "alexscaves:pewen_sapling": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "alexscaves:pewen_sign": {
+    "maxWaterDepth": 32,
+    "implosionChance": 0.4806853
+  },
+  "alexscaves:pewen_slab": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "alexscaves:pewen_stairs": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "alexscaves:pewen_trapdoor": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "alexscaves:pewen_wall_hanging_sign": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.4806853
+  },
+  "alexscaves:pewen_wall_sign": {
+    "maxWaterDepth": 32,
+    "implosionChance": 0.4806853
+  },
+  "alexscaves:pewen_wood": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.39013878
+  },
+  "alexscaves:ping_pong_sponge": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "alexscaves:porous_coprolith": {
+    "maxWaterDepth": 45,
+    "implosionChance": 0.3515562
+  },
+  "alexscaves:potted_ancient_sapling": {
+    "maxWaterDepth": 25,
+    "implosionChance": 0.6
+  },
+  "alexscaves:potted_curly_fern": {
+    "maxWaterDepth": 25,
+    "implosionChance": 0.6
+  },
+  "alexscaves:potted_cycad": {
+    "maxWaterDepth": 25,
+    "implosionChance": 0.6
+  },
+  "alexscaves:potted_fiddlehead": {
+    "maxWaterDepth": 25,
+    "implosionChance": 0.6
+  },
+  "alexscaves:potted_flytrap": {
+    "maxWaterDepth": 25,
+    "implosionChance": 0.6
+  },
+  "alexscaves:potted_pewen_pines": {
+    "maxWaterDepth": 25,
+    "implosionChance": 0.6
+  },
+  "alexscaves:potted_pewen_sapling": {
+    "maxWaterDepth": 25,
+    "implosionChance": 0.6
+  },
+  "alexscaves:potted_thornwood_branch": {
+    "maxWaterDepth": 25,
+    "implosionChance": 0.6
+  },
+  "alexscaves:potted_thornwood_sapling": {
+    "maxWaterDepth": 25,
+    "implosionChance": 0.6
+  },
+  "alexscaves:potted_underweed": {
+    "maxWaterDepth": 25,
+    "implosionChance": 0.6
+  },
+  "alexscaves:primal_magma": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.5344535
+  },
+  "alexscaves:purple_soda": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "alexscaves:quarry": {
+    "maxWaterDepth": 76,
+    "implosionChance": 0.09350506
+  },
+  "alexscaves:radon_lamp_black": {
+    "maxWaterDepth": 30,
+    "implosionChance": 0.25150934
+  },
+  "alexscaves:radon_lamp_blue": {
+    "maxWaterDepth": 30,
+    "implosionChance": 0.25150934
+  },
+  "alexscaves:radon_lamp_brown": {
+    "maxWaterDepth": 30,
+    "implosionChance": 0.25150934
+  },
+  "alexscaves:radon_lamp_cyan": {
+    "maxWaterDepth": 30,
+    "implosionChance": 0.25150934
+  },
+  "alexscaves:radon_lamp_gray": {
+    "maxWaterDepth": 30,
+    "implosionChance": 0.25150934
+  },
+  "alexscaves:radon_lamp_green": {
+    "maxWaterDepth": 30,
+    "implosionChance": 0.25150934
+  },
+  "alexscaves:radon_lamp_light_blue": {
+    "maxWaterDepth": 30,
+    "implosionChance": 0.25150934
+  },
+  "alexscaves:radon_lamp_light_gray": {
+    "maxWaterDepth": 30,
+    "implosionChance": 0.25150934
+  },
+  "alexscaves:radon_lamp_lime": {
+    "maxWaterDepth": 30,
+    "implosionChance": 0.25150934
+  },
+  "alexscaves:radon_lamp_magenta": {
+    "maxWaterDepth": 30,
+    "implosionChance": 0.25150934
+  },
+  "alexscaves:radon_lamp_orange": {
+    "maxWaterDepth": 30,
+    "implosionChance": 0.25150934
+  },
+  "alexscaves:radon_lamp_pink": {
+    "maxWaterDepth": 30,
+    "implosionChance": 0.25150934
+  },
+  "alexscaves:radon_lamp_purple": {
+    "maxWaterDepth": 30,
+    "implosionChance": 0.25150934
+  },
+  "alexscaves:radon_lamp_red": {
+    "maxWaterDepth": 30,
+    "implosionChance": 0.25150934
+  },
+  "alexscaves:radon_lamp_white": {
+    "maxWaterDepth": 30,
+    "implosionChance": 0.25150934
+  },
+  "alexscaves:radon_lamp_yellow": {
+    "maxWaterDepth": 30,
+    "implosionChance": 0.25150934
+  },
+  "alexscaves:radrock": {
+    "maxWaterDepth": 69,
+    "implosionChance": 0.15150933
+  },
+  "alexscaves:radrock_brick_slab": {
+    "maxWaterDepth": 69,
+    "implosionChance": 0.15150933
+  },
+  "alexscaves:radrock_brick_stairs": {
+    "maxWaterDepth": 69,
+    "implosionChance": 0.15150933
+  },
+  "alexscaves:radrock_brick_wall": {
+    "maxWaterDepth": 69,
+    "implosionChance": 0.15150933
+  },
+  "alexscaves:radrock_bricks": {
+    "maxWaterDepth": 69,
+    "implosionChance": 0.15150933
+  },
+  "alexscaves:radrock_chiseled": {
+    "maxWaterDepth": 69,
+    "implosionChance": 0.15150933
+  },
+  "alexscaves:radrock_slab": {
+    "maxWaterDepth": 69,
+    "implosionChance": 0.15150933
+  },
+  "alexscaves:radrock_stairs": {
+    "maxWaterDepth": 69,
+    "implosionChance": 0.15150933
+  },
+  "alexscaves:radrock_uranium_ore": {
+    "maxWaterDepth": 75,
+    "implosionChance": 0.10150933
+  },
+  "alexscaves:radrock_wall": {
+    "maxWaterDepth": 69,
+    "implosionChance": 0.15150933
+  },
+  "alexscaves:relicheirus_egg": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.5344535
+  },
+  "alexscaves:rock_candy_black": {
+    "maxWaterDepth": 48,
+    "implosionChance": 0.45837092
+  },
+  "alexscaves:rock_candy_blue": {
+    "maxWaterDepth": 48,
+    "implosionChance": 0.45837092
+  },
+  "alexscaves:rock_candy_brown": {
+    "maxWaterDepth": 48,
+    "implosionChance": 0.45837092
+  },
+  "alexscaves:rock_candy_cyan": {
+    "maxWaterDepth": 48,
+    "implosionChance": 0.45837092
+  },
+  "alexscaves:rock_candy_gray": {
+    "maxWaterDepth": 48,
+    "implosionChance": 0.45837092
+  },
+  "alexscaves:rock_candy_green": {
+    "maxWaterDepth": 48,
+    "implosionChance": 0.45837092
+  },
+  "alexscaves:rock_candy_light_blue": {
+    "maxWaterDepth": 48,
+    "implosionChance": 0.45837092
+  },
+  "alexscaves:rock_candy_light_gray": {
+    "maxWaterDepth": 48,
+    "implosionChance": 0.45837092
+  },
+  "alexscaves:rock_candy_lime": {
+    "maxWaterDepth": 48,
+    "implosionChance": 0.45837092
+  },
+  "alexscaves:rock_candy_magenta": {
+    "maxWaterDepth": 48,
+    "implosionChance": 0.45837092
+  },
+  "alexscaves:rock_candy_orange": {
+    "maxWaterDepth": 48,
+    "implosionChance": 0.45837092
+  },
+  "alexscaves:rock_candy_pink": {
+    "maxWaterDepth": 48,
+    "implosionChance": 0.45837092
+  },
+  "alexscaves:rock_candy_purple": {
+    "maxWaterDepth": 48,
+    "implosionChance": 0.45837092
+  },
+  "alexscaves:rock_candy_red": {
+    "maxWaterDepth": 48,
+    "implosionChance": 0.45837092
+  },
+  "alexscaves:rock_candy_white": {
+    "maxWaterDepth": 48,
+    "implosionChance": 0.45837092
+  },
+  "alexscaves:rock_candy_yellow": {
+    "maxWaterDepth": 48,
+    "implosionChance": 0.45837092
+  },
+  "alexscaves:rusty_barrel": {
+    "maxWaterDepth": 54,
+    "implosionChance": 0.27459225
+  },
+  "alexscaves:rusty_rebar": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.39013878
+  },
+  "alexscaves:rusty_scaffolding": {
+    "maxWaterDepth": 78,
+    "implosionChance": 0.07274113
+  },
+  "alexscaves:rusty_scrap_metal": {
+    "maxWaterDepth": 78,
+    "implosionChance": 0.07274113
+  },
+  "alexscaves:rusty_scrap_metal_plate": {
+    "maxWaterDepth": 78,
+    "implosionChance": 0.07274113
+  },
+  "alexscaves:scarlet_magnet": {
+    "maxWaterDepth": 70,
+    "implosionChance": 0.14350507
+  },
+  "alexscaves:scarlet_neodymium_node": {
+    "maxWaterDepth": 50,
+    "implosionChance": 0.30540898
+  },
+  "alexscaves:scarlet_neodymium_pillar": {
+    "maxWaterDepth": 50,
+    "implosionChance": 0.30540898
+  },
+  "alexscaves:scrap_metal": {
+    "maxWaterDepth": 78,
+    "implosionChance": 0.07274113
+  },
+  "alexscaves:scrap_metal_plate": {
+    "maxWaterDepth": 78,
+    "implosionChance": 0.07274113
+  },
+  "alexscaves:siren_light": {
+    "maxWaterDepth": 30,
+    "implosionChance": 0.29350507
+  },
+  "alexscaves:small_peppermint": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.39013878
+  },
+  "alexscaves:smooth_bone": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.39013878
+  },
+  "alexscaves:smooth_bone_slab": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.39013878
+  },
+  "alexscaves:smooth_bone_stairs": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.39013878
+  },
+  "alexscaves:smooth_bone_wall": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.39013878
+  },
+  "alexscaves:smooth_coprolith": {
+    "maxWaterDepth": 45,
+    "implosionChance": 0.3515562
+  },
+  "alexscaves:smooth_coprolith_slab": {
+    "maxWaterDepth": 45,
+    "implosionChance": 0.3515562
+  },
+  "alexscaves:smooth_coprolith_stairs": {
+    "maxWaterDepth": 45,
+    "implosionChance": 0.3515562
+  },
+  "alexscaves:smooth_coprolith_wall": {
+    "maxWaterDepth": 45,
+    "implosionChance": 0.3515562
+  },
+  "alexscaves:smooth_limestone": {
+    "maxWaterDepth": 43,
+    "implosionChance": 0.3695252
+  },
+  "alexscaves:smooth_limestone_slab": {
+    "maxWaterDepth": 43,
+    "implosionChance": 0.3695252
+  },
+  "alexscaves:smooth_limestone_stairs": {
+    "maxWaterDepth": 43,
+    "implosionChance": 0.3695252
+  },
+  "alexscaves:smooth_limestone_wall": {
+    "maxWaterDepth": 43,
+    "implosionChance": 0.3695252
+  },
+  "alexscaves:spelunkery_table": {
+    "maxWaterDepth": 45,
+    "implosionChance": 0.3497237
+  },
+  "alexscaves:sprinkles": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "alexscaves:stripped_candy_cane_block": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "alexscaves:stripped_candy_cane_pole": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "alexscaves:stripped_pewen_log": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.39013878
+  },
+  "alexscaves:stripped_pewen_wood": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.39013878
+  },
+  "alexscaves:stripped_thornwood_log": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.39013878
+  },
+  "alexscaves:stripped_thornwood_wood": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.39013878
+  },
+  "alexscaves:subterranodon_egg": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.5344535
+  },
+  "alexscaves:sugar_glass": {
+    "maxWaterDepth": 22,
+    "implosionChance": 0.585
+  },
+  "alexscaves:sulfur": {
+    "maxWaterDepth": 46,
+    "implosionChance": 0.33905622
+  },
+  "alexscaves:sulfur_bud_large": {
+    "maxWaterDepth": 34,
+    "implosionChance": 0.44013876
+  },
+  "alexscaves:sulfur_bud_medium": {
+    "maxWaterDepth": 34,
+    "implosionChance": 0.44013876
+  },
+  "alexscaves:sulfur_bud_small": {
+    "maxWaterDepth": 34,
+    "implosionChance": 0.44013876
+  },
+  "alexscaves:sulfur_cluster": {
+    "maxWaterDepth": 34,
+    "implosionChance": 0.44013876
+  },
+  "alexscaves:sundrop": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.32082406
+  },
+  "alexscaves:sweet_puff": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "alexscaves:sweetberry_ice_cream": {
+    "maxWaterDepth": 50,
+    "implosionChance": 0.31137055
+  },
+  "alexscaves:tesla_bulb": {
+    "maxWaterDepth": 30,
+    "implosionChance": 0.21021047
+  },
+  "alexscaves:thin_bone": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.39013878
+  },
+  "alexscaves:thornwood_branch": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "alexscaves:thornwood_button": {
+    "maxWaterDepth": 27,
+    "implosionChance": 0.5344535
+  },
+  "alexscaves:thornwood_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "alexscaves:thornwood_fence": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "alexscaves:thornwood_fence_gate": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "alexscaves:thornwood_hanging_sign": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.4806853
+  },
+  "alexscaves:thornwood_log": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.39013878
+  },
+  "alexscaves:thornwood_planks": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "alexscaves:thornwood_pressure_plate": {
+    "maxWaterDepth": 27,
+    "implosionChance": 0.5344535
+  },
+  "alexscaves:thornwood_sapling": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "alexscaves:thornwood_sign": {
+    "maxWaterDepth": 32,
+    "implosionChance": 0.4806853
+  },
+  "alexscaves:thornwood_slab": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "alexscaves:thornwood_stairs": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "alexscaves:thornwood_trapdoor": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "alexscaves:thornwood_wall_hanging_sign": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.4806853
+  },
+  "alexscaves:thornwood_wall_sign": {
+    "maxWaterDepth": 32,
+    "implosionChance": 0.4806853
+  },
+  "alexscaves:thornwood_wood": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.39013878
+  },
+  "alexscaves:tree_star": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "alexscaves:tremorsaurus_egg": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.5344535
+  },
+  "alexscaves:tremorzilla_egg": {
+    "maxWaterDepth": 182,
+    "implosionChance": 0.05
+  },
+  "alexscaves:tube_worm": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.39013878
+  },
+  "alexscaves:twilight_anemone": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "alexscaves:underweed": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "alexscaves:unrefined_waste": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.5344535
+  },
+  "alexscaves:uranium_rod": {
+    "maxWaterDepth": 35,
+    "implosionChance": 0.43337092
+  },
+  "alexscaves:vallumraptor_egg": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.5344535
+  },
+  "alexscaves:vanilla_ice_cream": {
+    "maxWaterDepth": 50,
+    "implosionChance": 0.31137055
+  },
+  "alexscaves:volcanic_core": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "alexscaves:wafer_cookie_block": {
+    "maxWaterDepth": 35,
+    "implosionChance": 0.43337092
+  },
+  "alexscaves:wafer_cookie_slab": {
+    "maxWaterDepth": 35,
+    "implosionChance": 0.43337092
+  },
+  "alexscaves:wafer_cookie_stairs": {
+    "maxWaterDepth": 35,
+    "implosionChance": 0.43337092
+  },
+  "alexscaves:wafer_cookie_wall": {
+    "maxWaterDepth": 35,
+    "implosionChance": 0.43337092
+  },
+  "alexscaves:waste_drum": {
+    "maxWaterDepth": 54,
+    "implosionChance": 0.27459225
+  },
   "anvilcore:creative_mob_core": {
     "maxWaterDepth": 272,
     "implosionChance": 0.05

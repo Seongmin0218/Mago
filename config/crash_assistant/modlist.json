@@ -61,6 +61,14 @@
     "curseForgeHash": 1040639099,
     "modrinthHash": "b36e8b2abeb37a5e8cc0f885e4fad93b3b6709ec"
   },
+  "alexscaves-2.0.4.jar": {
+    "jarName": "alexscaves-2.0.4.jar",
+    "modId": "alexscaves",
+    "name": "Alex\u0027s Caves",
+    "version": "2.0.4",
+    "curseForgeHash": 4053871250,
+    "modrinthHash": "dc05367863e98c877ffbe6c3253c4115c0c0ef7f"
+  },
   "alltheleaks-1.1.9+1.21.1-neoforge.jar": {
     "jarName": "alltheleaks-1.1.9+1.21.1-neoforge.jar",
     "modId": "alltheleaks",
@@ -189,13 +197,13 @@
     "curseForgeHash": 3828674781,
     "modrinthHash": "4a1828c61a420b3ef1b759b9cbe595de5c85a48e"
   },
-  "bettercombat-neoforge-2.3.2+1.21.1.jar": {
-    "jarName": "bettercombat-neoforge-2.3.2+1.21.1.jar",
+  "bettercombat-neoforge-2.4.0+1.21.1.jar": {
+    "jarName": "bettercombat-neoforge-2.4.0+1.21.1.jar",
     "modId": "bettercombat",
     "name": "Better Combat",
-    "version": "2.3.2+1.21.1",
-    "curseForgeHash": 4062790500,
-    "modrinthHash": "f752fbbf81027948ef4ab0fc0066260ccf574179"
+    "version": "2.4.0+1.21.1",
+    "curseForgeHash": 77274129,
+    "modrinthHash": "bacbc8c86671663e9998b141c5732250c1f4d4fb"
   },
   "BetterF3-11.0.3-NeoForge-1.21.1.jar": {
     "jarName": "BetterF3-11.0.3-NeoForge-1.21.1.jar",
@@ -389,13 +397,13 @@
     "curseForgeHash": 233801764,
     "modrinthHash": "ab0c74743a653020fe2dfc4986b43e893947f3e9"
   },
-  "citadel-2.7.0-1.21.1.jar": {
-    "jarName": "citadel-2.7.0-1.21.1.jar",
+  "citadel-2.7.1-1.21.1.jar": {
+    "jarName": "citadel-2.7.1-1.21.1.jar",
     "modId": "citadel",
     "name": "Citadel",
-    "version": "2.7.0",
-    "curseForgeHash": 2405245879,
-    "modrinthHash": "01b18dfa37528aebd63b49874c9ac7795a4fc084"
+    "version": "2.7.1",
+    "curseForgeHash": 1734622369,
+    "modrinthHash": "9d7873f74b418f4f83adf2ae41af75d2e8217cd6"
   },
   "climbable_ropes-2.1.0.jar": {
     "jarName": "climbable_ropes-2.1.0.jar",
