@@ -56,6 +56,24 @@
 	#If true, any time a water potion is created (ultimately a water bottle), the stack will also have its purity set
 	#(technical note: this inject is in PotionContents#createItemStack, which other code can act on the return value of.)
 	"Enforce Water Potion Purity" = false
+	#Prevent mounts like horses from hiding thirst bar
+	"Prevent Living Vehicles Hiding Thirst Bar" = false
+	#Top offset for the thirst bar, only when riding mounts and Prevent Living Vehicles Hiding Thirst Bar = true
+	# Default: 0
+	# Range: -100 ~ 100
+	"Thirst Bar Vehicle Top Offset" = 0
+	#Right offset for the thirst bar, only when riding mounts and Prevent Living Vehicles Hiding Thirst Bar = true
+	# Default: 0
+	# Range: -100 ~ 100
+	"Thirst Bar Vehicle Right Offset" = 0
+	#Top offset for the vanilla mount hearts, only when riding mounts and Prevent Living Vehicles Hiding Thirst Bar = true
+	# Default: 0
+	# Range: -100 ~ 100
+	"Vanilla Hearts Vehicle Top Offset" = 0
+	#Right offset for the vanilla mount hearts, only when riding mounts and Prevent Living Vehicles Hiding Thirst Bar = true
+	# Default: 0
+	# Range: -100 ~ 100
+	"Vanilla Hearts Vehicle Right Offset" = 0
 
 ["Ars Nouveau"]
 	#Whether or not the Ars Nouveau Potion Flask should restore thirst when consumed
@@ -146,5 +164,5 @@
 
 [Moonlight]
 	#If true, Moonlight's soft fluid system (e.g., the kind Supplementaries Jars use) will be capable of merging water FluidStacks that do not have the same purity
-	#The resulting fluid takes the lower (dirtier) purity value, because dirty water contaminates clean water. Thirst mod has this same mechanic, but only for neoforge fluid tanks
+	#The resulting fluid takes the lower (dirtier) purity value, because dirty water contaminates clean water. Thirst mod has this same mechanic built-in, but only for neoforge fluid tanks
 	"Soft Fluid Water Merge" = true

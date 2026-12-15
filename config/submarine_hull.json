@@ -10821,6 +10821,14 @@
     "maxWaterDepth": 59,
     "implosionChance": 0.39013878
   },
+  "chromeware:augment_table": {
+    "maxWaterDepth": 37,
+    "implosionChance": 0.43337092
+  },
+  "chromeware:body_pod": {
+    "maxWaterDepth": 167,
+    "implosionChance": 0.05
+  },
   "chromeware:military_immunosuppressant": {
     "maxWaterDepth": 400,
     "implosionChance": 0.05
@@ -15401,6 +15409,10 @@
     "maxWaterDepth": 85,
     "implosionChance": 0.25540897
   },
+  "createaddition:electric_pump": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
   "createaddition:electrum_block": {
     "maxWaterDepth": 85,
     "implosionChance": 0.25540897
@@ -15436,6 +15448,10 @@
   "createaddition:seed_oil": {
     "maxWaterDepth": 400,
     "implosionChance": 0.05
+  },
+  "createaddition:servo_motor": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
   },
   "createaddition:small_light_connector": {
     "maxWaterDepth": 68,
@@ -53021,6 +53037,1414 @@
     "maxWaterDepth": 76,
     "implosionChance": 0.31137055
   },
+  "refinedstorage:1024b_fluid_storage_block": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:16k_storage_block": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:1k_storage_block": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:256b_fluid_storage_block": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:4096b_fluid_storage_block": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:4k_storage_block": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:64b_fluid_storage_block": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:64k_storage_block": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:autocrafter": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:autocrafter_manager": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:autocrafting_monitor": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:black_autocrafter": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:black_autocrafter_manager": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:black_autocrafting_monitor": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:black_cable": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:black_constructor": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:black_controller": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:black_crafting_grid": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:black_creative_controller": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:black_destructor": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:black_detector": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:black_disk_interface": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:black_exporter": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:black_external_storage": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:black_grid": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:black_importer": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:black_network_receiver": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:black_network_transmitter": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:black_pattern_grid": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:black_relay": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:black_security_manager": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:black_wireless_transmitter": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:blue_autocrafter": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:blue_autocrafter_manager": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:blue_autocrafting_monitor": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:blue_cable": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:blue_constructor": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:blue_controller": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:blue_crafting_grid": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:blue_creative_controller": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:blue_destructor": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:blue_detector": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:blue_disk_interface": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:blue_exporter": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:blue_external_storage": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:blue_grid": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:blue_importer": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:blue_network_receiver": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:blue_network_transmitter": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:blue_pattern_grid": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:blue_relay": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:blue_security_manager": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:blue_wireless_transmitter": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:brown_autocrafter": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:brown_autocrafter_manager": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:brown_autocrafting_monitor": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:brown_cable": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:brown_constructor": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:brown_controller": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:brown_crafting_grid": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:brown_creative_controller": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:brown_destructor": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:brown_detector": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:brown_disk_interface": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:brown_exporter": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:brown_external_storage": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:brown_grid": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:brown_importer": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:brown_network_receiver": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:brown_network_transmitter": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:brown_pattern_grid": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:brown_relay": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:brown_security_manager": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:brown_wireless_transmitter": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:cable": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:constructor": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:controller": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:crafting_grid": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:creative_controller": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:creative_fluid_storage_block": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:creative_portable_grid": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:creative_storage_block": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:cyan_autocrafter": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:cyan_autocrafter_manager": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:cyan_autocrafting_monitor": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:cyan_cable": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:cyan_constructor": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:cyan_controller": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:cyan_crafting_grid": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:cyan_creative_controller": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:cyan_destructor": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:cyan_detector": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:cyan_disk_interface": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:cyan_exporter": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:cyan_external_storage": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:cyan_grid": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:cyan_importer": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:cyan_network_receiver": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:cyan_network_transmitter": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:cyan_pattern_grid": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:cyan_relay": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:cyan_security_manager": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:cyan_wireless_transmitter": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:destructor": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:detector": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:disk_drive": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:disk_interface": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:exporter": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:external_storage": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:gray_autocrafter": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:gray_autocrafter_manager": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:gray_autocrafting_monitor": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:gray_controller": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:gray_crafting_grid": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:gray_creative_controller": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:gray_detector": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:gray_disk_interface": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:gray_grid": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:gray_network_receiver": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:gray_network_transmitter": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:gray_pattern_grid": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:gray_relay": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:gray_security_manager": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:gray_wireless_transmitter": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:green_autocrafter": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:green_autocrafter_manager": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:green_autocrafting_monitor": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:green_cable": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:green_constructor": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:green_controller": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:green_crafting_grid": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:green_creative_controller": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:green_destructor": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:green_detector": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:green_disk_interface": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:green_exporter": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:green_external_storage": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:green_grid": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:green_importer": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:green_network_receiver": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:green_network_transmitter": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:green_pattern_grid": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:green_relay": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:green_security_manager": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:green_wireless_transmitter": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:grid": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:importer": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:interface": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:light_blue_cable": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:light_blue_constructor": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:light_blue_destructor": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:light_blue_exporter": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:light_blue_external_storage": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:light_blue_importer": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:light_gray_autocrafter": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:light_gray_autocrafter_manager": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:light_gray_autocrafting_monitor": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:light_gray_cable": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:light_gray_constructor": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:light_gray_controller": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:light_gray_crafting_grid": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:light_gray_creative_controller": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:light_gray_destructor": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:light_gray_detector": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:light_gray_disk_interface": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:light_gray_exporter": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:light_gray_external_storage": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:light_gray_grid": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:light_gray_importer": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:light_gray_network_receiver": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:light_gray_network_transmitter": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:light_gray_pattern_grid": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:light_gray_relay": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:light_gray_security_manager": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:light_gray_wireless_transmitter": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:lime_autocrafter": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:lime_autocrafter_manager": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:lime_autocrafting_monitor": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:lime_cable": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:lime_constructor": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:lime_controller": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:lime_crafting_grid": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:lime_creative_controller": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:lime_destructor": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:lime_detector": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:lime_disk_interface": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:lime_exporter": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:lime_external_storage": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:lime_grid": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:lime_importer": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:lime_network_receiver": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:lime_network_transmitter": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:lime_pattern_grid": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:lime_relay": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:lime_security_manager": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:lime_wireless_transmitter": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:machine_casing": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:magenta_autocrafter": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:magenta_autocrafter_manager": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:magenta_autocrafting_monitor": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:magenta_cable": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:magenta_constructor": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:magenta_controller": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:magenta_crafting_grid": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:magenta_creative_controller": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:magenta_destructor": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:magenta_detector": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:magenta_disk_interface": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:magenta_exporter": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:magenta_external_storage": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:magenta_grid": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:magenta_importer": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:magenta_network_receiver": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:magenta_network_transmitter": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:magenta_pattern_grid": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:magenta_relay": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:magenta_security_manager": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:magenta_wireless_transmitter": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:network_receiver": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:network_transmitter": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:orange_autocrafter": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:orange_autocrafter_manager": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:orange_autocrafting_monitor": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:orange_cable": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:orange_constructor": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:orange_controller": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:orange_crafting_grid": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:orange_creative_controller": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:orange_destructor": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:orange_detector": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:orange_disk_interface": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:orange_exporter": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:orange_external_storage": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:orange_grid": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:orange_importer": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:orange_network_receiver": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:orange_network_transmitter": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:orange_pattern_grid": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:orange_relay": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:orange_security_manager": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:orange_wireless_transmitter": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:pattern_grid": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:pink_autocrafter": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:pink_autocrafter_manager": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:pink_autocrafting_monitor": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:pink_cable": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:pink_constructor": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:pink_controller": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:pink_crafting_grid": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:pink_creative_controller": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:pink_destructor": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:pink_detector": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:pink_disk_interface": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:pink_exporter": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:pink_external_storage": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:pink_grid": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:pink_importer": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:pink_network_receiver": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:pink_network_transmitter": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:pink_pattern_grid": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:pink_relay": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:pink_security_manager": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:pink_wireless_transmitter": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:portable_grid": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:purple_autocrafter": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:purple_autocrafter_manager": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:purple_autocrafting_monitor": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:purple_cable": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:purple_constructor": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:purple_controller": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:purple_crafting_grid": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:purple_creative_controller": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:purple_destructor": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:purple_detector": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:purple_disk_interface": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:purple_exporter": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:purple_external_storage": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:purple_grid": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:purple_importer": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:purple_network_receiver": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:purple_network_transmitter": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:purple_pattern_grid": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:purple_relay": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:purple_security_manager": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:purple_wireless_transmitter": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:red_autocrafter": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:red_autocrafter_manager": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:red_autocrafting_monitor": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:red_cable": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:red_constructor": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:red_controller": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:red_crafting_grid": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:red_creative_controller": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:red_destructor": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:red_detector": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:red_disk_interface": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:red_exporter": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:red_external_storage": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:red_grid": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:red_importer": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:red_network_receiver": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:red_network_transmitter": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:red_pattern_grid": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:red_relay": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:red_security_manager": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:red_wireless_transmitter": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:relay": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:security_manager": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:storage_monitor": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:white_autocrafter": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:white_autocrafter_manager": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:white_autocrafting_monitor": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:white_cable": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:white_constructor": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:white_controller": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:white_crafting_grid": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:white_creative_controller": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:white_destructor": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:white_detector": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:white_disk_interface": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:white_exporter": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:white_external_storage": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:white_grid": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:white_importer": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:white_network_receiver": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:white_network_transmitter": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:white_pattern_grid": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:white_relay": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:white_security_manager": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:white_wireless_transmitter": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:wireless_transmitter": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:yellow_autocrafter": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:yellow_autocrafter_manager": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:yellow_autocrafting_monitor": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:yellow_cable": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:yellow_constructor": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:yellow_controller": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:yellow_crafting_grid": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:yellow_creative_controller": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:yellow_destructor": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:yellow_detector": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:yellow_disk_interface": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:yellow_exporter": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:yellow_external_storage": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:yellow_grid": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:yellow_importer": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.5524895
+  },
+  "refinedstorage:yellow_network_receiver": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:yellow_network_transmitter": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:yellow_pattern_grid": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:yellow_relay": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:yellow_security_manager": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "refinedstorage:yellow_wireless_transmitter": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
   "sereneseasons:season_sensor": {
     "maxWaterDepth": 30,
     "implosionChance": 0.57176787
@@ -53512,6 +54936,10 @@
   "sophisticatedbackpacks:netherite_backpack": {
     "maxWaterDepth": 105,
     "implosionChance": 0.05
+  },
+  "sophisticatedbackpacks:sleeping_bag": {
+    "maxWaterDepth": 18,
+    "implosionChance": 0.57176787
   },
   "supplementaries:ash": {
     "maxWaterDepth": 17,
