@@ -250,7 +250,8 @@ ServerEvents.recipes(event => {
     'pastry_sheet',
 
     [
-      WHEAT_DOUGH
+      WHEAT_DOUGH,
+      BUTTER
     ],
 
     ED + 'sheet',
