@@ -5,7 +5,10 @@ aeroconnectedfluidvessel-1.0.0.jar
 aeronauticscompat-1.1.3.jar
 aeroportals-1.21.1-1.1.1.jar
 aeroworks-1.2.11.jar
+alexscaves_nuclear_convergence-1.5.0.jar
+alexscaves-2.0.10.jar
 alexscaves-2.0.4.jar
+alexscavesbettercombat-1.0.1.jar
 alltheleaks-1.1.9+1.21.1-neoforge.jar
 almostunified-neoforge-1.21.1-1.4.2.jar
 AmbientSounds_NEOFORGE_v6.3.8_mc1.21.1.jar
@@ -48,6 +51,7 @@ charginggadgets-1.14.1.jar
 chimericlib-neoforge-2.2.0.jar
 chromeware-1.4.1.jar
 Chunky-NeoForge-1.4.23.jar
+citadel-1.21.1-2.7.6.jar
 citadel-2.7.1-1.21.1.jar
 climbable_ropes-2.1.0.jar
 cloth-config-15.0.140-neoforge.jar
@@ -65,8 +69,6 @@ copycats-3.0.11-mc.1.21.1-neoforge.jar
 Corgilib-NeoForge-1.21.1-5.0.0.9.jar
 crabbersdelight-1.21.1-1.2.6.jar
 craftedcore-5.8.2.jar
-CrashAssistant-neoforge-1.20.6-1.21.4-1.11.10.jar
-Create Aeronautics Gyroscope Stabilizers.jar
 create_aero_radar-0.1.1-1.21.1.jar
 create_aeronautics_automated_logistics-0.5.2.jar
 create_aeronautics_ftb_chunks-1.21.1-NeoForge-1.1.0.jar
@@ -76,13 +78,11 @@ create_connected-1.3.2-mc1.21.1.jar
 create_ironspell_recipe-1.2.1-neoforge-1.21.1.jar
 create_jetpack_curios-1.2.0-neoforge-1.21.1.jar
 create_jetpack-forge-5.2.1.jar
-create_ltab-4.0.3.jar
-create_pillagers_arise NeoForge 1.21.1-132.36.jar
 create_radar-5.1.1-1.21.1.jar
 create_simulated_thrusters-1.21.1-NeoForge-1.1.1.jar
 create_sophback_compat-1.0.jar
 create_submarine-3.4.8.jar
-create_the_air_wars-4.01.jar
+create_the_air_wars-5.00.jar
 create_tweaked_controllers-1.21.1-1.2.7.jar
 create_wizardry-1.21.1-0.5.0.jar
 create-1.21.1-6.0.10.jar
@@ -100,7 +100,7 @@ createfurnitureseats-4.8.17.jar
 create-integrated-farming-1.4.4.jar
 createliquidfuel-2.1.1-1.21.1.jar
 create-new-age-1.2.0+neoforge-mc1.21.1.jar
-createnuclear-1.3.2-beta.3-neoforge.jar
+createnuclear-2.0.2-neoforge.jar
 create-otbwg-compat-1.0.jar
 createthrusters-bundled-V0.1.19.jar
 createtransmission-1.2.1+neoforge-create6-1.21.1.jar
@@ -110,12 +110,12 @@ crystal_chronicles-0.1.3-alpha.jar
 culturaldelights-1.21.1-0.19.8.jar
 cupboard-1.21.1-3.8.jar
 curios-neoforge-9.5.1+1.21.1.jar
+damagestats-1.3.1-1.21.1.jar
 deeperdarker-neoforge-1.21.1-1.4.1.jar
 Diet-1.21.1-NeoForge.jar
 dirigo-neoforge-1.21.1-1.3.0.jar
 discerning_the_eldritch-1.4.3-1.21.jar
 displaydelight-1.7.0.jar
-dummmmmmy-1.21-2.0.12-neoforge.jar
 EasyAnvils-v21.1.0-1.21.1-NeoForge.jar
 EasyMagic-v21.1.4-1.21.1-NeoForge.jar
 enchdesc-neoforge-1.21.1-21.1.10.jar
@@ -125,7 +125,6 @@ ess_requiem-0.1.6.jar
 expandability-12.0.0.jar
 extra_copycats-1.0.2.jar
 extradelight-2.7.2.jar
-fancytoasts-neoforge-1.21.1-1.4.7.jar
 farmers_attributes-neoforge-1.9.0+mc1.21.1.jar
 FarmersDelight-1.21.1-1.3.4.jar
 FarmersRespite-1.21.1-3.0.1.jar
@@ -200,8 +199,6 @@ kotlinforforge-5.12.0-all.jar
 kubejs-neoforge-2101.7.2-build.368.jar
 L_Ender's Cataclysm 1.21.1-3.31-optimaztion2.jar
 lc_claim_economy-4.4.1.jar
-legendary_monsters-2.2.2 MC 1.21.1.jar
-legendary_spellbooks-1.21.1+neo-0.3.2.jar
 Leiv's API_NeoForge_1.21.1 (v.1.0.0).jar
 Leiv's Config Menu_NeoForge_1.21.1 (v.1.0.0).jar
 Leiv's GUI Engine_NeoForge_1.21.1 (v.1.0.0).jar
@@ -217,7 +214,6 @@ lostcities-1.21-8.4.6.jar
 mago_compat-1.0.0.jar
 magoaddon-0.1.0.jar
 maid_restaurant-0.2.8.jar
-maidbeacon-1.0.1.jar
 mca-neoforge-7.7.36-beta.3+1.21.1.jar
 memorysettings-1.21-6.0.jar
 mezz_config-1.21.1-neoforge-0.7.4-standalone.jar
@@ -228,6 +224,7 @@ moonlight-1.21.1-3.7.2-neoforge.jar
 MouseTweaks-neoforge-mc1.21-2.26.1.jar
 mowziesmobs-1.21.1-1.8.2.jar
 multiplayer_boss_fight-neoforge1.21.1-1.0.3.jar
+MutantMonsters-v21.1.1-1.21.1-NeoForge.jar
 NaturesCompass-1.21.1-3.4.0-neoforge.jar
 neruina-3.3.2+1.21.1-neoforge.jar
 nightlights-neoforge-1.21.1-1.4.0.jar
@@ -241,6 +238,7 @@ Placebo-1.21.1-9.9.1.jar
 player-animation-lib-forge-2.0.4+1.21.1.jar
 polymorph-neoforge-1.1.0+1.21.1.jar
 portable_engine_liquid_fuel-2.0.0-neoforge-1.21.1.jar
+powerful_dummy-21-0.0.10.jar
 PresenceFootsteps-1.21.1-1.12.0-beta.1-1.21NeoForge.jar
 prickle-neoforge-1.21.1-21.1.11.jar
 prometheus-neoforge-1.21-1.2.5.jar
@@ -268,7 +266,6 @@ sablejade-1.2.1.jar
 sable-neoforge-1.21.1-2.0.6.jar
 saturn-mc1.21.1-0.1.5.jar
 Searchables-neoforge-1.21.1-1.0.2.jar
-security_create-1.0.0-neoforge-1.21.1.jar
 SereneSeasons-neoforge-1.21.1-10.1.0.3.jar
 shieldgrid-1.1.6.jar
 SimplyBows-neoforge-0.1.4.jar
@@ -333,7 +330,6 @@ walkers-5.8.11.jar
 westernpump-0.0.14.jar
 whats-that-slot-neoforge-1.3.6+1.21.jar
 wind_spellbooks-1.0.4.jar
-woodwalkers_spellbooks-0.3.1-BETA.jar
 xaerominimap-neoforge-1.21.1-26.1.0.jar
 XaeroPlus-2.33.1+neoforge-1.21.1-WM1.41.2-MM26.1.0.jar
 xaerotrainmap-1.0.0.jar

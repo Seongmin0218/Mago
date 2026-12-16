@@ -61,6 +61,14 @@
     "curseForgeHash": 1040639099,
     "modrinthHash": "b36e8b2abeb37a5e8cc0f885e4fad93b3b6709ec"
   },
+  "alexscaves-2.0.10.jar": {
+    "jarName": "alexscaves-2.0.10.jar",
+    "modId": "alexscaves",
+    "name": "Alex\u0027s Caves",
+    "version": "2.0.10",
+    "curseForgeHash": 1053475531,
+    "modrinthHash": "366ddaac40f14cd0102f026b4d999753fc1db2a4"
+  },
   "alexscaves-2.0.4.jar": {
     "jarName": "alexscaves-2.0.4.jar",
     "modId": "alexscaves",
@@ -68,6 +76,22 @@
     "version": "2.0.4",
     "curseForgeHash": 4053871250,
     "modrinthHash": "dc05367863e98c877ffbe6c3253c4115c0c0ef7f"
+  },
+  "alexscaves_nuclear_convergence-1.5.0.jar": {
+    "jarName": "alexscaves_nuclear_convergence-1.5.0.jar",
+    "modId": "alexscaves_nuclear_convergence",
+    "name": "Alex\u0027s Caves: Nuclear Convergence",
+    "version": "1.5.0",
+    "curseForgeHash": 1317927424,
+    "modrinthHash": "11815f83c8112dacdde887f92df0cf9854cae173"
+  },
+  "alexscavesbettercombat-1.0.1.jar": {
+    "jarName": "alexscavesbettercombat-1.0.1.jar",
+    "modId": "alexscavesbettercombat",
+    "name": "data",
+    "version": "1.0.1",
+    "curseForgeHash": 1916706805,
+    "modrinthHash": "47e5cdf1abb51ac31fc9c78dfb0011de625ec2ca"
   },
   "alltheleaks-1.1.9+1.21.1-neoforge.jar": {
     "jarName": "alltheleaks-1.1.9+1.21.1-neoforge.jar",
@@ -404,6 +428,14 @@
     "version": "1.4.23",
     "curseForgeHash": 233801764,
     "modrinthHash": "ab0c74743a653020fe2dfc4986b43e893947f3e9"
+  },
+  "citadel-1.21.1-2.7.6.jar": {
+    "jarName": "citadel-1.21.1-2.7.6.jar",
+    "modId": "citadel",
+    "name": "Citadel",
+    "version": "2.7.6",
+    "curseForgeHash": 3647258928,
+    "modrinthHash": "e0392370117ec16a721f8d65728944398de77607"
   },
   "citadel-2.7.1-1.21.1.jar": {
     "jarName": "citadel-2.7.1-1.21.1.jar",
@@ -827,13 +859,13 @@
     "curseForgeHash": 543281262,
     "modrinthHash": "a29f65eb4bbded2ca977a1453f90b6570e812b85"
   },
-  "createnuclear-1.3.2-beta.3-neoforge.jar": {
-    "jarName": "createnuclear-1.3.2-beta.3-neoforge.jar",
+  "createnuclear-2.0.2-neoforge.jar": {
+    "jarName": "createnuclear-2.0.2-neoforge.jar",
     "modId": "createnuclear",
     "name": "Create Nuclear",
-    "version": "1.3.2-beta.3",
-    "curseForgeHash": 277870458,
-    "modrinthHash": "c4349006fd07e614b0de3c5982d7f0d0a818c98c"
+    "version": "2.0.2",
+    "curseForgeHash": 3047832577,
+    "modrinthHash": "931b325e98245b9efa1606e44d4c797d249fcf63"
   },
   "createthrusters-bundled-V0.1.19.jar": {
     "jarName": "createthrusters-bundled-V0.1.19.jar",
@@ -899,6 +931,14 @@
     "curseForgeHash": 933317947,
     "modrinthHash": "418fcd42e3a7844c9bdc71c9b6401fdb3894e0c4"
   },
+  "damagestats-1.3.1-1.21.1.jar": {
+    "jarName": "damagestats-1.3.1-1.21.1.jar",
+    "modId": "damagestats",
+    "name": "DamageStats",
+    "version": "1.3.1-1.21.1+build.21",
+    "curseForgeHash": 3852039014,
+    "modrinthHash": "720adae3ab7472e9fa127070d20c2e2018d6d496"
+  },
   "deeperdarker-neoforge-1.21.1-1.4.1.jar": {
     "jarName": "deeperdarker-neoforge-1.21.1-1.4.1.jar",
     "modId": "deeperdarker",
@@ -938,14 +978,6 @@
     "version": "1.7.0",
     "curseForgeHash": 3603844914,
     "modrinthHash": "0d2040a348a1d42907561babff9ac983c466b825"
-  },
-  "dummmmmmy-1.21-2.0.12-neoforge.jar": {
-    "jarName": "dummmmmmy-1.21-2.0.12-neoforge.jar",
-    "modId": "dummmmmmy",
-    "name": "MmmMmmMmmMmm",
-    "version": "1.21-2.0.12",
-    "curseForgeHash": 2607034126,
-    "modrinthHash": "0e69c2a8e4e51df42e45b2d6deb3a855bdf8dce6"
   },
   "EasyAnvils-v21.1.0-1.21.1-NeoForge.jar": {
     "jarName": "EasyAnvils-v21.1.0-1.21.1-NeoForge.jar",
@@ -1616,22 +1648,6 @@
     "curseForgeHash": 3630991013,
     "modrinthHash": "a01db289b533d38fd4529a3ddb07e38d00986a94"
   },
-  "legendary_monsters-2.2.2 MC 1.21.1.jar": {
-    "jarName": "legendary_monsters-2.2.2 MC 1.21.1.jar",
-    "modId": "legendary_monsters",
-    "name": "legendary_monsters",
-    "version": "1.21.1",
-    "curseForgeHash": 4076317845,
-    "modrinthHash": "8910859ba94190dd8cbc8c2c1e2f07562db729b4"
-  },
-  "legendary_spellbooks-1.21.1+neo-0.3.2.jar": {
-    "jarName": "legendary_spellbooks-1.21.1+neo-0.3.2.jar",
-    "modId": "legendary_spellbooks",
-    "name": "Legendary Spellbooks",
-    "version": "0.3.2",
-    "curseForgeHash": 3947089039,
-    "modrinthHash": "bda5b1fbe50ad834a6a76ad36789743c1057ebf5"
-  },
   "Leiv\u0027s API_NeoForge_1.21.1 (v.1.0.0).jar": {
     "jarName": "Leiv\u0027s API_NeoForge_1.21.1 (v.1.0.0).jar",
     "modId": "leivsapi",
@@ -1837,6 +1853,14 @@
     "curseForgeHash": 3203599183,
     "modrinthHash": "d691e2a0e5d58043c5d1d18dce1ab7d5f188edea"
   },
+  "MutantMonsters-v21.1.1-1.21.1-NeoForge.jar": {
+    "jarName": "MutantMonsters-v21.1.1-1.21.1-NeoForge.jar",
+    "modId": "mutantmonsters",
+    "name": "Mutant Monsters",
+    "version": "21.1.1",
+    "curseForgeHash": 2173260079,
+    "modrinthHash": "c9981cf323d5e0fd49387ad20dafec1f58b2c88d"
+  },
   "NaturesCompass-1.21.1-3.4.0-neoforge.jar": {
     "jarName": "NaturesCompass-1.21.1-3.4.0-neoforge.jar",
     "modId": "naturescompass",
@@ -1940,6 +1964,14 @@
     "version": "2.0.0",
     "curseForgeHash": 622087083,
     "modrinthHash": "f9602c7f9a8268507a835bfa47db1512d356dae7"
+  },
+  "powerful_dummy-21-0.0.10.jar": {
+    "jarName": "powerful_dummy-21-0.0.10.jar",
+    "modId": "powerful_dummy",
+    "name": "Powerful Dummy",
+    "version": "21-0.0.10",
+    "curseForgeHash": 3523832033,
+    "modrinthHash": "151e9fe6cb4291aad88df87db6c5aad4777b1eea"
   },
   "PresenceFootsteps-1.21.1-1.12.0-beta.1-1.21NeoForge.jar": {
     "jarName": "PresenceFootsteps-1.21.1-1.12.0-beta.1-1.21NeoForge.jar",

@@ -1693,6 +1693,50 @@
     "maxWaterDepth": 54,
     "implosionChance": 0.27459225
   },
+  "alexscaves_nuclear_convergence:abyssmarine_thorium_ore": {
+    "maxWaterDepth": 71,
+    "implosionChance": 0.31137055
+  },
+  "alexscaves_nuclear_convergence:coprolith_lead_ore": {
+    "maxWaterDepth": 71,
+    "implosionChance": 0.31137055
+  },
+  "alexscaves_nuclear_convergence:coprolith_silver_ore": {
+    "maxWaterDepth": 71,
+    "implosionChance": 0.31137055
+  },
+  "alexscaves_nuclear_convergence:guanostone_nitrate_ore": {
+    "maxWaterDepth": 71,
+    "implosionChance": 0.31137055
+  },
+  "alexscaves_nuclear_convergence:guanostone_silver_ore": {
+    "maxWaterDepth": 71,
+    "implosionChance": 0.31137055
+  },
+  "alexscaves_nuclear_convergence:radrock_coal_ore": {
+    "maxWaterDepth": 71,
+    "implosionChance": 0.31137055
+  },
+  "alexscaves_nuclear_convergence:radrock_iron_ore": {
+    "maxWaterDepth": 71,
+    "implosionChance": 0.31137055
+  },
+  "alexscaves_nuclear_convergence:radrock_lead_ore": {
+    "maxWaterDepth": 71,
+    "implosionChance": 0.31137055
+  },
+  "alexscaves_nuclear_convergence:radrock_nitrate_ore": {
+    "maxWaterDepth": 71,
+    "implosionChance": 0.31137055
+  },
+  "alexscaves_nuclear_convergence:tuff_copper_ore": {
+    "maxWaterDepth": 71,
+    "implosionChance": 0.31137055
+  },
+  "alexscaves_nuclear_convergence:tuff_thorium_ore": {
+    "maxWaterDepth": 71,
+    "implosionChance": 0.31137055
+  },
   "anvilcore:creative_mob_core": {
     "maxWaterDepth": 272,
     "implosionChance": 0.05
@@ -15193,6 +15237,10 @@
     "maxWaterDepth": 79,
     "implosionChance": 0.26021048
   },
+  "create_the_air_wars:anti_aircraft_launcher": {
+    "maxWaterDepth": 77,
+    "implosionChance": 0.27459225
+  },
   "create_the_air_wars:c_25a": {
     "maxWaterDepth": 76,
     "implosionChance": 0.31021047
@@ -15201,17 +15249,13 @@
     "maxWaterDepth": 50,
     "implosionChance": 0.31021047
   },
-  "create_the_air_wars:c_3k": {
-    "maxWaterDepth": 76,
-    "implosionChance": 0.31021047
+  "create_the_air_wars:camera": {
+    "maxWaterDepth": 59,
+    "implosionChance": 0.39013878
   },
-  "create_the_air_wars:c_9_rocketbox": {
-    "maxWaterDepth": 148,
-    "implosionChance": 0.05
-  },
-  "create_the_air_wars:c_9emptyrocketbox": {
-    "maxWaterDepth": 148,
-    "implosionChance": 0.05
+  "create_the_air_wars:computer": {
+    "maxWaterDepth": 65,
+    "implosionChance": 0.3497237
   },
   "create_the_air_wars:deep_state_amalgam_ore": {
     "maxWaterDepth": 71,
@@ -15229,9 +15273,9 @@
     "maxWaterDepth": 76,
     "implosionChance": 0.31021047
   },
-  "create_the_air_wars:efssdfsdf": {
-    "maxWaterDepth": 76,
-    "implosionChance": 0.31021047
+  "create_the_air_wars:fab_1500": {
+    "maxWaterDepth": 59,
+    "implosionChance": 0.39013878
   },
   "create_the_air_wars:fab_3000": {
     "maxWaterDepth": 76,
@@ -15239,10 +15283,6 @@
   },
   "create_the_air_wars:fab_3000trueblock": {
     "maxWaterDepth": 50,
-    "implosionChance": 0.31021047
-  },
-  "create_the_air_wars:gdffgdgdg": {
-    "maxWaterDepth": 76,
     "implosionChance": 0.31021047
   },
   "create_the_air_wars:gtdfdgf": {
@@ -15253,13 +15293,25 @@
     "maxWaterDepth": 77,
     "implosionChance": 0.27459225
   },
+  "create_the_air_wars:heattrap": {
+    "maxWaterDepth": 77,
+    "implosionChance": 0.27459225
+  },
+  "create_the_air_wars:kh101": {
+    "maxWaterDepth": 77,
+    "implosionChance": 0.27459225
+  },
   "create_the_air_wars:machinegun": {
     "maxWaterDepth": 84,
     "implosionChance": 0.26021048
   },
-  "create_the_air_wars:navigator": {
-    "maxWaterDepth": 77,
-    "implosionChance": 0.27459225
+  "create_the_air_wars:minigun": {
+    "maxWaterDepth": 88,
+    "implosionChance": 0.24021047
+  },
+  "create_the_air_wars:monitor": {
+    "maxWaterDepth": 65,
+    "implosionChance": 0.3497237
   },
   "create_the_air_wars:nine_k_119m": {
     "maxWaterDepth": 76,
@@ -15269,9 +15321,9 @@
     "maxWaterDepth": 76,
     "implosionChance": 0.31021047
   },
-  "create_the_air_wars:ozm_72": {
-    "maxWaterDepth": 76,
-    "implosionChance": 0.31021047
+  "create_the_air_wars:plane_monitor": {
+    "maxWaterDepth": 65,
+    "implosionChance": 0.3497237
   },
   "create_the_air_wars:rim_7": {
     "maxWaterDepth": 76,
@@ -15320,6 +15372,14 @@
   "create_the_air_wars:tomahawk": {
     "maxWaterDepth": 76,
     "implosionChance": 0.31021047
+  },
+  "create_the_air_wars:vihr": {
+    "maxWaterDepth": 77,
+    "implosionChance": 0.27459225
+  },
+  "create_the_air_wars:x25ml": {
+    "maxWaterDepth": 77,
+    "implosionChance": 0.27459225
   },
   "create_tweaked_controllers:tweaked_lectern_controller": {
     "maxWaterDepth": 45,
@@ -17873,6 +17933,14 @@
     "maxWaterDepth": 71,
     "implosionChance": 0.31137055
   },
+  "createnuclear:deepslate_nitrate_ore": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "createnuclear:deepslate_thorium_ore": {
+    "maxWaterDepth": 71,
+    "implosionChance": 0.31137055
+  },
   "createnuclear:deepslate_uranium_ore": {
     "maxWaterDepth": 71,
     "implosionChance": 0.31137055
@@ -17901,6 +17969,14 @@
     "maxWaterDepth": 68,
     "implosionChance": 0.330409
   },
+  "createnuclear:nitrate_ore": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "createnuclear:nitrogen": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
   "createnuclear:polished_cut_autunite": {
     "maxWaterDepth": 66,
     "implosionChance": 0.34290898
@@ -17921,7 +17997,15 @@
     "maxWaterDepth": 68,
     "implosionChance": 0.330409
   },
+  "createnuclear:raw_thorium_block": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
   "createnuclear:raw_uranium_block": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "createnuclear:reactor_alarm": {
     "maxWaterDepth": 68,
     "implosionChance": 0.330409
   },
@@ -17941,17 +18025,21 @@
     "maxWaterDepth": 88,
     "implosionChance": 0.20540899
   },
+  "createnuclear:reactor_fluid_input": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
   "createnuclear:reactor_frame": {
     "maxWaterDepth": 63,
     "implosionChance": 0.36137056
   },
-  "createnuclear:reactor_input": {
-    "maxWaterDepth": 72,
-    "implosionChance": 0.30540898
-  },
   "createnuclear:reactor_output": {
     "maxWaterDepth": 88,
     "implosionChance": 0.20540899
+  },
+  "createnuclear:reactor_rod_input": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
   },
   "createnuclear:reinforced_glass": {
     "maxWaterDepth": 30,
@@ -17974,6 +18062,18 @@
     "implosionChance": 0.34290898
   },
   "createnuclear:steel_block": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "createnuclear:thorium": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "createnuclear:thorium_block": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "createnuclear:thorium_ore": {
     "maxWaterDepth": 68,
     "implosionChance": 0.330409
   },
@@ -26477,10 +26577,6 @@
     "maxWaterDepth": 41,
     "implosionChance": 0.50122136
   },
-  "gyro:gyroscope": {
-    "maxWaterDepth": 85,
-    "implosionChance": 0.25540897
-  },
   "hazennstuff:abysslate": {
     "maxWaterDepth": 58,
     "implosionChance": 0.23905621
@@ -32968,190 +33064,6 @@
   "lancenestapi:advanced_display_block": {
     "maxWaterDepth": 17,
     "implosionChance": 0.585469
-  },
-  "legendary_monsters:ancient_dripstone_block": {
-    "maxWaterDepth": 40,
-    "implosionChance": 0.39013878
-  },
-  "legendary_monsters:ancient_dripstone_brick_pillar": {
-    "maxWaterDepth": 40,
-    "implosionChance": 0.39013878
-  },
-  "legendary_monsters:ancient_dripstone_brick_slab": {
-    "maxWaterDepth": 40,
-    "implosionChance": 0.39013878
-  },
-  "legendary_monsters:ancient_dripstone_brick_stairs": {
-    "maxWaterDepth": 37,
-    "implosionChance": 0.41513878
-  },
-  "legendary_monsters:ancient_dripstone_brick_wall": {
-    "maxWaterDepth": 40,
-    "implosionChance": 0.39013878
-  },
-  "legendary_monsters:ancient_dripstone_bricks": {
-    "maxWaterDepth": 40,
-    "implosionChance": 0.39013878
-  },
-  "legendary_monsters:ancient_dripstone_tile_slab": {
-    "maxWaterDepth": 40,
-    "implosionChance": 0.39013878
-  },
-  "legendary_monsters:ancient_dripstone_tile_stairs": {
-    "maxWaterDepth": 37,
-    "implosionChance": 0.41513878
-  },
-  "legendary_monsters:ancient_dripstone_tile_wall": {
-    "maxWaterDepth": 40,
-    "implosionChance": 0.39013878
-  },
-  "legendary_monsters:ancient_dripstone_tiles": {
-    "maxWaterDepth": 40,
-    "implosionChance": 0.39013878
-  },
-  "legendary_monsters:annihilation_lantern": {
-    "maxWaterDepth": 65,
-    "implosionChance": 0.3497237
-  },
-  "legendary_monsters:big_spike_trap_block": {
-    "maxWaterDepth": 41,
-    "implosionChance": 0.39013878
-  },
-  "legendary_monsters:chiseled_ancient_dripstone_bricks": {
-    "maxWaterDepth": 40,
-    "implosionChance": 0.39013878
-  },
-  "legendary_monsters:chiseled_diorite": {
-    "maxWaterDepth": 44,
-    "implosionChance": 0.4806853
-  },
-  "legendary_monsters:chiseled_enderstone_bricks": {
-    "maxWaterDepth": 65,
-    "implosionChance": 0.3497237
-  },
-  "legendary_monsters:chiseled_enderstone_pillar": {
-    "maxWaterDepth": 65,
-    "implosionChance": 0.3497237
-  },
-  "legendary_monsters:cloud_block": {
-    "maxWaterDepth": 29,
-    "implosionChance": 0.4806853
-  },
-  "legendary_monsters:cloud_bricks": {
-    "maxWaterDepth": 29,
-    "implosionChance": 0.4806853
-  },
-  "legendary_monsters:cobbled_enderstone": {
-    "maxWaterDepth": 65,
-    "implosionChance": 0.3497237
-  },
-  "legendary_monsters:cobbled_enderstone_slab": {
-    "maxWaterDepth": 65,
-    "implosionChance": 0.3497237
-  },
-  "legendary_monsters:cobbled_enderstone_stairs": {
-    "maxWaterDepth": 65,
-    "implosionChance": 0.3497237
-  },
-  "legendary_monsters:cobbled_enderstone_wall": {
-    "maxWaterDepth": 65,
-    "implosionChance": 0.3497237
-  },
-  "legendary_monsters:ender_anchor": {
-    "maxWaterDepth": 400,
-    "implosionChance": 0.05
-  },
-  "legendary_monsters:enderitium_block": {
-    "maxWaterDepth": 400,
-    "implosionChance": 0.05
-  },
-  "legendary_monsters:enderitium_ore": {
-    "maxWaterDepth": 65,
-    "implosionChance": 0.3497237
-  },
-  "legendary_monsters:enderstone": {
-    "maxWaterDepth": 65,
-    "implosionChance": 0.3497237
-  },
-  "legendary_monsters:enderstone_brick_slab": {
-    "maxWaterDepth": 65,
-    "implosionChance": 0.3497237
-  },
-  "legendary_monsters:enderstone_brick_stairs": {
-    "maxWaterDepth": 65,
-    "implosionChance": 0.3497237
-  },
-  "legendary_monsters:enderstone_brick_wall": {
-    "maxWaterDepth": 65,
-    "implosionChance": 0.3497237
-  },
-  "legendary_monsters:enderstone_bricks": {
-    "maxWaterDepth": 65,
-    "implosionChance": 0.3497237
-  },
-  "legendary_monsters:enderstone_pillar": {
-    "maxWaterDepth": 65,
-    "implosionChance": 0.3497237
-  },
-  "legendary_monsters:enderstone_slab": {
-    "maxWaterDepth": 65,
-    "implosionChance": 0.3497237
-  },
-  "legendary_monsters:enderstone_stairs": {
-    "maxWaterDepth": 65,
-    "implosionChance": 0.3497237
-  },
-  "legendary_monsters:enderstone_wall": {
-    "maxWaterDepth": 65,
-    "implosionChance": 0.3497237
-  },
-  "legendary_monsters:indestructible_block": {
-    "maxWaterDepth": 400,
-    "implosionChance": 0.05
-  },
-  "legendary_monsters:polished_diorite_pillar": {
-    "maxWaterDepth": 44,
-    "implosionChance": 0.4806853
-  },
-  "legendary_monsters:skeletosaurus_egg": {
-    "maxWaterDepth": 40,
-    "implosionChance": 0.5344535
-  },
-  "legendary_monsters:small_spike_trap_block": {
-    "maxWaterDepth": 41,
-    "implosionChance": 0.39013878
-  },
-  "legendary_monsters:smooth_enderstone": {
-    "maxWaterDepth": 65,
-    "implosionChance": 0.3497237
-  },
-  "legendary_monsters:smooth_enderstone_slab": {
-    "maxWaterDepth": 65,
-    "implosionChance": 0.3497237
-  },
-  "legendary_monsters:smooth_enderstone_stairs": {
-    "maxWaterDepth": 65,
-    "implosionChance": 0.3497237
-  },
-  "legendary_monsters:smooth_enderstone_wall": {
-    "maxWaterDepth": 65,
-    "implosionChance": 0.3497237
-  },
-  "legendary_monsters:somber_trapdoor": {
-    "maxWaterDepth": 272,
-    "implosionChance": 0.05
-  },
-  "legendary_monsters:soul_candle": {
-    "maxWaterDepth": 17,
-    "implosionChance": 0.585469
-  },
-  "legendary_monsters:swinging_axe": {
-    "maxWaterDepth": 272,
-    "implosionChance": 0.05
-  },
-  "legendary_monsters:teleport_machine": {
-    "maxWaterDepth": 272,
-    "implosionChance": 0.05
   },
   "lightmanscurrency:armor_display": {
     "maxWaterDepth": 1,
@@ -48608,6 +48520,14 @@
   "mowziesmobs:thatch_block": {
     "maxWaterDepth": 23,
     "implosionChance": 0.5344535
+  },
+  "mutantmonsters:mutant_skeleton_skull": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.4806853
+  },
+  "mutantmonsters:mutant_skeleton_wall_skull": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.4806853
   },
   "nightlights:dimmable_light": {
     "maxWaterDepth": 40,
