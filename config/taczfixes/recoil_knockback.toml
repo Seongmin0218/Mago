@@ -1,0 +1,32 @@
+[recoil_knockback]
+	#是否启用开火击退。默认值：false
+	enable = false
+	#开火击退的力度大小。默认值：0.01
+	# Default: 0.01
+	# Range: 0.0 ~ 1.0
+	multiplier = 0.01
+	#潜行时开火击退的力度大小。默认值：0.005
+	# Default: 0.005
+	# Range: 0.0 ~ 1.0
+	sneak_multiplier = 0.005
+	#半自动模式的开火击退力度倍率。默认值：4
+	# Default: 4.0
+	# Range: 1.0 ~ 10.0
+	semi_factor = 4.0
+	#禁用连发模式的配件列表。
+	#Example: ["ccrp:ammo_mod_hap"]
+	burst_block_attachments = ["ccrp:ammo_mod_hap"]
+	#爆炸击退是否仅对子弹生效。默认值：true
+	explosion_bullet_only = false
+	#子弹无法穿透的实体列表。
+	#Example: ["irons_spellbooks:shield"]
+	unpierceable_entities = ["irons_spellbooks:shield"]
+	#降低指定实体所受子弹伤害的列表。格式: "entity_id,reduction"
+	#"entity_id"为其命名空间id，"reduction"为其降低伤害的比例。
+	damage_reduction_entities = ["irons_spellbooks:shield,0.95"]
+	#子弹命中实体后，此子弹是否在一定时间内忽略此实体。默认值：true
+	ignore_damaged_entity_enable = true
+	#子弹命中实体后，此子弹忽略此实体的时间。默认值：500
+	# Default: 500
+	# Range: 0 ~ 600000
+	ignore_damaged_entity_cooldown_ms = 500

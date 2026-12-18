@@ -1,0 +1,33 @@
+[dynamic_crosshair]
+	#是否启用动态准星。默认值：true
+	enabled = true
+	#动态准星扩散强度倍率。默认值：1.0
+	# Default: 1.0
+	# Range: 0.0 ~ 5.0
+	factor = 1.0
+	#开火瞬间准星扩散倍率。默认值：2.0
+	# Default: 2.0
+	# Range: 1.0 ~ 10.0
+	fire_expansion = 2.0
+	#准星扩散恢复时间。默认值：0.25
+	# Default: 0.25
+	# Range: 0.0 ~ 2.0
+	recover_seconds = 0.25
+	#静止准星扩散倍率。默认值：0.75
+	# Default: 0.75
+	# Range: 0.0 ~ 5.0
+	speed_still_factor = 0.75
+	#最大准星扩散所需速度。默认值：6.0
+	# Default: 6.0
+	# Range: 0.1 ~ 50.0
+	speed_max = 6.0
+	#最大准星扩散倍率。默认值：1.25
+	# Default: 1.25
+	# Range: 0.0 ~ 5.0
+	speed_max_factor = 1.25
+	#是否启用阻挡提示。默认值：true
+	blocked_crosshair_enabled = true
+	#阻挡提示的显示大小。默认值：10
+	# Default: 10
+	# Range: 4 ~ 32
+	blocked_crosshair_size = 10

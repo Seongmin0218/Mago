@@ -1,0 +1,188 @@
+#Tactical armor, heavy ballistic vests, mobility tradeoffs, and blast/projectile perks (Vanilla, TaCZ, Create Big Cannons)
+[armor_and_vests]
+	#Whether equipped Tactical Vests absorb a percentage of incoming combat damage.
+	enableVestDamageReduction = true
+	#Enable dedicated Blast/Explosion and Ballistic/Projectile protection bonuses on Heavy Armor (Juggernaut) and Tactical Vests, including TaCZ bullets and Create Big Cannons shells/shrapnel.
+	enableHeavyArmorPerks = true
+	#Apply realistic movement speed penalties to Heavy Armor (Juggernaut Suit) and inserted Ballistic Plates (empty vests carry no weight penalty).
+	enableHeavyArmorMobilityPenalty = true
+	#Time in ticks required to insert a Ballistic Plate via Hold Right-Click or Quick-Plate (20 ticks = 1 second; default 30 = 1.5s).
+	# Default: 30
+	# Range: 5 ~ 100
+	plateInsertTicks = 30
+	#Multiplier for heavy armor & vest movement speed penalties (0.0 = no slowdown, 1.0 = default, 2.0 = double weight).
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	mobilityPenaltyMultiplier = 1.0
+	#Multiplier for heavy armor & vest explosion/blast resistance (TNT, Creepers, MWC grenades, Create Big Cannons HE/Flak blasts).
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	blastProtectionMultiplier = 1.0
+	#Multiplier for heavy armor & vest ballistic/projectile resistance (Arrows, TaCZ bullets, Create Big Cannons shrapnel/grapeshot/autocannon/cannon rounds).
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	projectileProtectionMultiplier = 1.0
+	#Fraction of heavy armor/vest ballistic & blast protection that still applies against Armor-Piercing rounds that bypass vanilla armor (e.g. TaCZ AP bullets, Create Big Cannons AP/cannon shells). Never blocks magic, void, fall, drowning, or starvation.
+	# Default: 0.45
+	# Range: 0.0 ~ 1.0
+	armorPiercingMitigationFactor = 0.45
+	#Hard cap on combined heavy armor + vest blast/projectile perk damage reduction (0.70 = max 70% perk mitigation).
+	# Default: 0.7
+	# Range: 0.1 ~ 0.85
+	maxTotalPerkReduction = 0.7
+
+#Tactical Grenades (M67 Frag, Impact, Flashbang, M18 Smoke, CS Gas)
+[grenades]
+	#Allow Frag and Impact grenades to break soft blocks (glass, foliage, wooden doors/planks, small inner dirt crater). Stone, metal, and block entities (chests/barrels) are never broken.
+	enableSoftBlockBreaching = true
+	#Allow the Quick-Throw Grenade keybind (default H) to pull and throw grenades from Belt, Vest, or Inventory while holding another item/gun.
+	enableQuickThrow = true
+	#Probability (0.0 to 1.0) that a thrown grenade is a dud and fails to detonate (0.0 = never, 0.02 = 2.0% wartime average).
+	# Default: 0.02
+	# Range: 0.0 ~ 1.0
+	grenadeDudChance = 0.02
+	#Probability (0.0 to 1.0) that pulling a timed grenade's pin triggers a defective striker/fuse that blows prematurely in your hand after 0.5-1.0s (0.0 = never, 0.005 = 0.5% wartime average).
+	# Default: 0.005
+	# Range: 0.0 ~ 1.0
+	grenadePrematureDetonationChance = 0.005
+	#Maximum direct blast/shrapnel damage dealt by an M67 Frag Grenade at point-blank range.
+	# Default: 18.0
+	# Range: 1.0 ~ 100.0
+	fragMaxDamage = 18.0
+	#Effective damage radius (in blocks) of an M67 Frag Grenade.
+	# Default: 8.5
+	# Range: 2.0 ~ 24.0
+	fragDamageRadius = 8.5
+	#Maximum direct blast damage dealt by an Impact Grenade at point-blank range.
+	# Default: 14.0
+	# Range: 1.0 ~ 100.0
+	impactMaxDamage = 14.0
+	#Effective damage radius (in blocks) of an Impact Grenade.
+	# Default: 6.5
+	# Range: 2.0 ~ 24.0
+	impactDamageRadius = 6.5
+	#Maximum effective radius (in blocks) of a Flashbang Grenade.
+	# Default: 16.0
+	# Range: 4.0 ~ 32.0
+	flashRadius = 16.0
+	#Active smoke cloud duration in ticks for an M18 Smoke Grenade (20 ticks = 1 second; default 900 = 45s).
+	# Default: 900
+	# Range: 40 ~ 3600
+	smokeDurationTicks = 900
+	#Total toxic cloud lifetime in ticks for a CS Gas Grenade (20 ticks = 1 second; default 1500 = 75s).
+	# Default: 1500
+	# Range: 100 ~ 6000
+	gasDurationTicks = 1500
+	#Multiplier for CS Gas toxic inhalation damage against unprotected targets.
+	# Default: 1.0
+	# Range: 0.0 ~ 5.0
+	gasDamageScale = 1.0
+
+#Ballistic Riot Shield (TaCZ low-caliber full block, rifle/heavy/cannon directional reduction)
+[riot_shield]
+	#Allow the Ballistic Riot Shield to intercept TaCZ bullets, custom gunpack projectiles, and Create Big Cannons hits when actively blocking toward the shooter.
+	enableRiotShieldBulletBlocking = true
+	#Allow firing and reloading a TaCZ pistol held in your off-hand (hip-fire only, no ADS) while holding or blocking with the Ballistic Riot Shield in your main hand.
+	enableRiotShieldOffhandPistol = true
+	#Damage ceiling for unknown/modpack gun bullets to be classified as low-caliber (100% blocked by Riot Shield).
+	# Default: 7.5
+	# Range: 1.0 ~ 30.0
+	riotShieldLowCaliberMaxDamage = 7.5
+	#Frontal damage reduction against medium-caliber rifle fire while blocking with the Riot Shield (0.75 = 75% blocked).
+	# Default: 0.75
+	# Range: 0.0 ~ 1.0
+	riotShieldRifleReduction = 0.75
+	#Frontal damage reduction against heavy sniper/anti-materiel calibers, shield-bypassing explosions, and Create Big Cannons while blocking (0.45 = 45% blocked).
+	# Default: 0.45
+	# Range: 0.0 ~ 1.0
+	riotShieldHeavyReduction = 0.45
+
+#Tactical Medical Supplies (Field Bandage, Combat Painkillers, Combat Stim, IFAK, Large Field Medical Kit)
+[medical]
+	#Enable using tactical medical supplies and deployed Large Field Medical Kits.
+	enableMedicalItems = true
+	#Apply a brief post-adrenaline crash (5s Slowness I + Hunger I) when the Combat Stim's 15s surge wears off.
+	enableStimCrash = true
+	#Allow deployed Large Field Medical Kits to emit a gentle Regeneration I aura to nearby wounded players.
+	enableMedkitAura = true
+	#Radius (in blocks) of a deployed Large Field Medical Kit's passive healing aura.
+	# Default: 4.0
+	# Range: 1.0 ~ 12.0
+	medkitAuraRadius = 4.0
+	#Global multiplier for instant HP restored by medical items and deployed medical kits.
+	# Default: 1.0
+	# Range: 0.25 ~ 3.0
+	medicalHealMultiplier = 1.0
+	#Global multiplier for hold-right-click application times on medical items (0.5 = twice as fast, 2.0 = twice as slow).
+	# Default: 1.0
+	# Range: 0.25 ~ 3.0
+	medicalUseTimeMultiplier = 1.0
+
+#Tactical Electronics (Wireless Camera, Tablet, Gas Detector)
+[electronics]
+	#Proximity detection radius (in blocks) around toxic gas clouds for the Gas Detector.
+	# Default: 13.0
+	# Range: 4.0 ~ 32.0
+	gasDetectorRange = 13.0
+	#Duration (in seconds) that a Wireless Camera remains linked to a tagged mob or player.
+	# Default: 300
+	# Range: 30 ~ 3600
+	cameraEntityTrackSeconds = 300
+
+#Tactical NPCs (Bandits, Soldiers) & Automated Turrets (TaCZ-armed with automatic vanilla fallback)
+[npcs]
+	#Master toggle for ALL natural NPC spawning (set to false to completely disable Bandit & Soldier natural spawns).
+	enableNpcSpawns = true
+	#Allow hostile Bandits to spawn naturally across surface overworld biomes (requires enableNpcSpawns = true).
+	enableBanditSpawns = true
+	#Allow rare neutral/friendly Soldier patrols to spawn naturally across surface overworld biomes (requires enableNpcSpawns = true).
+	enableSoldierPatrolSpawns = true
+	#Probability (0.0 to 1.0) that a natural Bandit spawn attempt succeeds (default 0.25; lower for rarer bandits, up to 1.0 for frequent spawns).
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	banditSpawnChance = 0.25
+	#Probability (0.0 to 1.0) that a natural Soldier patrol spawn attempt succeeds (default 0.08; lower for rarer patrols, up to 1.0 for frequent patrols).
+	# Default: 0.08
+	# Range: 0.0 ~ 1.0
+	soldierSpawnChance = 0.08
+	#If true, natural Bandit spawns are restricted to nighttime / dark surface areas (block/sky light <= 7) like vanilla monsters.
+	banditSpawnOnlyAtNight = false
+	#Damage multiplier applied to TaCZ bullets fired by Bandits and Soldiers (0.35 = balanced tactical firefights without instant 1-taps).
+	# Default: 0.35
+	# Range: 0.05 ~ 2.0
+	npcBulletDamageMultiplier = 0.35
+	#Damage multiplier applied to bullets fired by Automated Turrets.
+	# Default: 0.55
+	# Range: 0.05 ~ 3.0
+	turretBulletDamageMultiplier = 0.55
+	#Accuracy multiplier for Bandit and Soldier gunfire (higher = tighter aim, lower = wider spread).
+	# Default: 1.0
+	# Range: 0.25 ~ 2.5
+	npcAccuracyMultiplier = 1.0
+	#Chance (0.0 to 1.0) for a killed Bandit or Soldier to drop their held TaCZ firearm (always stripped of mob dummy ammo; default 0.05 = 5%).
+	# Default: 0.05
+	# Range: 0.0 ~ 1.0
+	npcGunDropChance = 0.05
+	#Allow Bandits and Soldiers to occasionally toss tactical grenades (M67 Frag, M18 Smoke, Flashbang) during combat.
+	enableNpcGrenades = true
+	#List of TaCZ gun IDs Bandits can spawn with (invalid/uninstalled IDs are skipped automatically).
+	banditWeapons = ["tacz:ak47", "tacz:ak74m", "tacz:m870", "tacz:ump45", "tacz:uzi", "tacz:glock_17", "tacz:m1911"]
+	#List of TaCZ gun IDs Soldier Riflemen and Night-Ops can spawn with.
+	soldierWeapons = ["tacz:m4a1", "tacz:hk416d", "tacz:scar_l", "tacz:mk18", "tacz:hk_mp5a5"]
+	#List of TaCZ sniper/DMR gun IDs Soldier Snipers can spawn with.
+	soldierSniperWeapons = ["tacz:m700", "tacz:svd", "tacz:ai_awp"]
+
+#Tactical Backpacks (Squad Back-Access, Auto-Trauma Thresholds)
+[backpacks]
+	#Allow other players to right-click your worn backpack from behind to open/share its contents (Arma/DayZ style).
+	enableTeammateBackpackAccess = true
+	#Require the interacting player to stand behind the backpack wearer when opening their worn backpack (prevents accidental opens during face-to-face healing).
+	teammateAccessOnlyFromBehind = true
+	#Health fraction (0.0 to 1.0) at or below which the Auto-Trauma Module automatically applies a Field Bandage (default 0.55 = 55% HP).
+	# Default: 0.55
+	# Range: 0.1 ~ 0.95
+	autoTraumaBandageHealthThreshold = 0.55
+	#Health fraction (0.0 to 1.0) at or below which the Auto-Trauma Module automatically administers Combat Painkillers (default 0.40 = 40% HP).
+	# Default: 0.4
+	# Range: 0.1 ~ 0.9
+	autoTraumaPainkillerHealthThreshold = 0.4

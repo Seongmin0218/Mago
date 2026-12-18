@@ -1,0 +1,27 @@
+[auto_craft]
+	#是否开启工作台自动合成功能。默认值：true
+	enabled = true
+	#每次自动合成的基础时长。默认值：0.1
+	# Default: 0.1
+	# Range: 0.0 ~ 60.0
+	base_seconds = 0.1
+	#配方中每种材料增加的时长。默认值：0.25
+	# Default: 0.25
+	# Range: 0.0 ~ 10.0
+	seconds_per_type = 0.25
+	#配方中每个材料增加的时长。默认值：0.05
+	# Default: 0.05
+	# Range: 0.0 ~ 10.0
+	seconds_per_item = 0.05
+	#每次完成合成后的冷却时长。默认值：0.1
+	# Default: 0.1
+	# Range: 0.0 ~ 60.0
+	cooldown_seconds = 0.1
+	#枪械工作台容纳FE的上限。默认值：0
+	# Default: 0
+	# Range: > 0
+	power_capacity = 0
+	#枪械工作台自动合成消耗FE的速度。默认值：0
+	# Default: 0
+	# Range: > 0
+	auto_consumption = 0

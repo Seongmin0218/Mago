@@ -1,0 +1,18 @@
+[stepless_zoom]
+	#是否启用瞄具无极变倍功能。默认值：true
+	enabled = true
+	#按住 Ctrl 滚动滚轮时，倍率调整速度的倍率。默认值：4
+	# Default: 4.0
+	# Range: 1.0 ~ 10.0
+	zoom_ctrl_multiplier = 4.0
+	#按住 Alt 滚动滚轮时，倍率调整速度的倍率。默认值：0.25
+	# Default: 0.25
+	# Range: 0.1 ~ 1.0
+	zoom_alt_multiplier = 0.25
+	#是否开启全局无极变倍。默认值：false
+	#开启后筒状瞄具默认启用无极变倍。
+	global_enabled = false
+	#全局无极变倍的倍率调整速度。默认值：0.5
+	# Default: 0.5
+	# Range: 0.01 ~ 10.0
+	global_speed = 0.5

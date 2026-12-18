@@ -1,0 +1,30 @@
+#Night Vision, Thermal Vision, and 3D Equipment Visual Settings
+[optics_and_visuals]
+	#Smoothly animate NVG and Thermal Goggles flipping up onto the forehead when off and down over the eyes when active.
+	enableNvgFlipAnimation = true
+	#Duration (in seconds) of the NVG/Thermal flip-up and flip-down animation.
+	# Default: 0.26
+	# Range: 0.05 ~ 1.0
+	nvgFlipDurationSeconds = 0.26
+	#Brightness multiplier for Night Vision and Thermal Vision post-processing shaders.
+	# Default: 1.0
+	# Range: 0.3 ~ 2.0
+	nvgBrightnessMultiplier = 1.0
+	#Film grain/static intensity multiplier for Night Vision and Thermal Vision (0.0 = no grain).
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	nvgGrainMultiplier = 1.0
+	#Render the circular goggle vignette rim when Night Vision or Thermal Vision is active.
+	nvgVignetteEnabled = true
+	#Hide 2nd-layer player skin overlays (hat/jacket/sleeves/pants) covered by MWC 3D armor to prevent visual clipping.
+	hideCoveredSkinOverlays = true
+	#Show the compact 1-3 segment ballistic armor plate HUD bar above your armor icons while wearing a Tactical Vest.
+	showPlateHud = true
+	#Horizontal pixel offset for the ballistic plate HUD bar.
+	# Default: 0
+	# Range: -500 ~ 500
+	plateHudOffsetX = 0
+	#Vertical pixel offset for the ballistic plate HUD bar.
+	# Default: 0
+	# Range: -500 ~ 500
+	plateHudOffsetY = 0

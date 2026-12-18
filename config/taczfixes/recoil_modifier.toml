@@ -1,0 +1,23 @@
+[recoil_modifier]
+	#是否启用首发后坐力倍率。默认值：false
+	enabled = false
+	#非首次开火的后坐力倍率。默认值：1.0
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	factor = 1.0
+	#首次开火的竖直后坐力倍率。默认值：3.0
+	# Default: 3.0
+	# Range: 1.0 ~ 10.0
+	pause_factor_pitch = 3.0
+	#首次开火的水平后坐力倍率。默认值：1.5
+	# Default: 1.5
+	# Range: 1.0 ~ 10.0
+	pause_factor_yaw = 1.5
+	#禁用首发后坐力倍率的枪械列表。
+	#Example: ["rfp:m2hb", "rfp:dshkm"]
+	disabled_guns = ["rfp:m2hb", "rfp:dshkm"]
+	#后坐力叠加。默认值：false
+	#false：保持原逻辑，下一次开火打断上一次开火的后坐力上抬。
+	#true：每一发开火向上的后坐力作为独立图层叠加；向下的回正部分会被下一发开火打断，
+	#停火后只有最后一发的向下段生效(相机回落约最后一发的抬升量，之前叠加的抬升保留)。
+	recoil_stacking = false

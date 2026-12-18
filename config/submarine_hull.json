@@ -48529,6 +48529,18 @@
     "maxWaterDepth": 44,
     "implosionChance": 0.4806853
   },
+  "mwc_equipment:large_medkit": {
+    "maxWaterDepth": 42,
+    "implosionChance": 0.52299964
+  },
+  "mwc_equipment:placed_backpack": {
+    "maxWaterDepth": 36,
+    "implosionChance": 0.42637056
+  },
+  "mwc_equipment:turret_base": {
+    "maxWaterDepth": 81,
+    "implosionChance": 0.28040898
+  },
   "nightlights:dimmable_light": {
     "maxWaterDepth": 40,
     "implosionChance": 0.50653845
@@ -52957,6 +52969,18 @@
     "maxWaterDepth": 76,
     "implosionChance": 0.31137055
   },
+  "refinedcreation:logistics_bridge": {
+    "maxWaterDepth": 62,
+    "implosionChance": 0.39852893
+  },
+  "refinedcreation:logistics_dispatcher": {
+    "maxWaterDepth": 62,
+    "implosionChance": 0.39852893
+  },
+  "refinedcreation:logistics_workbench": {
+    "maxWaterDepth": 62,
+    "implosionChance": 0.39852893
+  },
   "refinedstorage:1024b_fluid_storage_block": {
     "maxWaterDepth": 72,
     "implosionChance": 0.30540898
@@ -55838,6 +55862,30 @@
     "implosionChance": 0.6
   },
   "supplementaries:wind_vane": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "tacz:ammo_storage": {
+    "maxWaterDepth": 64,
+    "implosionChance": 0.39013878
+  },
+  "tacz:ammo_storage_diamond": {
+    "maxWaterDepth": 64,
+    "implosionChance": 0.39013878
+  },
+  "tacz:ammo_storage_gold": {
+    "maxWaterDepth": 64,
+    "implosionChance": 0.39013878
+  },
+  "tacz:glow_gun_pegboard": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "tacz:gun_display_case": {
+    "maxWaterDepth": 30,
+    "implosionChance": 0.05
+  },
+  "tacz:gun_pegboard": {
     "maxWaterDepth": 101,
     "implosionChance": 0.15540898
   },

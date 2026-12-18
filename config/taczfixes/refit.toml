@@ -1,0 +1,63 @@
+[refit]
+	#是否对 grip、laser、scope、stock 和自定义配件槽启用配件定位调整。默认值：true
+	pos_alter_enabled = true
+	#配件定位调整的最大值。默认值：1.0
+	# Default: 1.0
+	# Range: -10.0 ~ 10.0
+	pos_alter_max = 1.0
+	#配件定位调整的最小值。默认值：-1.0
+	# Default: -1.0
+	# Range: -10.0 ~ 10.0
+	pos_alter_min = -1.0
+	#是否隐藏不可用的默认配件槽。默认值：false
+	hide_unavailable_default_slots = false
+	#是否开启虚拟配件。默认值：creative
+	#开启后配件拆下不返还背包、安装不消耗, 改装界面候选栏显示所有可用配件。
+	#Allowed Values: TRUE, CREATIVE, FALSE
+	virtual_attachments = "CREATIVE"
+	#是否显示"保存改装方案"和"加载改装方案"按钮。默认值：true
+	show_preset_buttons = true
+	#是否显示改装界面的搜索框。默认值：true
+	show_search_box = true
+	#是否显示改装界面的调色按钮。默认值：true
+	show_recolor_button = true
+	#配件槽尺寸。默认值：1.0
+	# Default: 1.0
+	# Range: 0.5 ~ 2.0
+	slot_size = 1.0
+	#改装界面提示文字的显示时长（毫秒）。默认值：1000
+	# Default: 1000
+	# Range: 100 ~ 10000
+	toast_duration_ms = 1000
+	#改装界面提示文字开始淡出的时长（毫秒）。默认值：500
+	# Default: 500
+	# Range: 0 ~ 5000
+	toast_fade_ms = 500
+	#改装视角模式下，滚轮缩放的最小倍率。默认值：0.5
+	# Default: 0.5
+	# Range: 0.05 ~ 1.0
+	view_zoom_min = 0.5
+	#改装视角模式下，滚轮缩放的最大倍率。默认值：4
+	# Default: 4.0
+	# Range: 1.0 ~ 100.0
+	view_zoom_max = 4.0
+	#改装界面按钮背景的不透明度。0=全透明，1=不透明。默认值：0.45
+	# Default: 0.45
+	# Range: 0.0 ~ 1.0
+	button_opacity = 0.45
+	#配件改装点数的全局默认消耗。默认值：0
+	# Default: 0
+	# Range: 0 ~ 100
+	point_default_consume = 0
+	#调色分组的色相权重。默认值：2.0
+	# Default: 2.0
+	# Range: 0.0 ~ 20.0
+	recolor_hue_weight = 2.0
+	#调色分组的饱和度权重。默认值：1.0
+	# Default: 1.0
+	# Range: 0.0 ~ 20.0
+	recolor_saturation_weight = 1.0
+	#调色分组的亮度权重。默认值：1.0
+	# Default: 1.0
+	# Range: 0.0 ~ 20.0
+	recolor_lightness_weight = 1.0

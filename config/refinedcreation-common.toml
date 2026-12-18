@@ -1,0 +1,17 @@
+#Refined Storage energy consumed per tick by the Logistics Bridge.
+# Default: 8
+# Range: 0 ~ 9223372036854775807
+bridgeEnergyUsage = 8
+#How many packages may wait in a Logistics Dispatcher's Packager before the dispatcher stops
+#accepting more autocrafting work. RS retries once the queue drains.
+# Default: 10
+# Range: 1 ~ 1000
+dispatcherMaxQueuedPackages = 10
+#Whether items the RS network can autocraft show up in Create Stock Keepers (as infinite), and
+#whether ordering them through a Logistics Bridge starts RS autocrafting tasks.
+bridgeAutocrafting = true
+#How long a Logistics Bridge holds an order while waiting for RS autocrafting, in ticks.
+#After this, whatever is in storage is packaged even if the tasks are still running.
+# Default: 6000
+# Range: > 20
+bridgeCraftingTimeoutTicks = 6000

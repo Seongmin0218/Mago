@@ -1,0 +1,350 @@
+[gun_light]
+	#枪械动态光照的最大同时存在光源数量。默认值：1024
+	# Default: 1024
+	# Range: 1 ~ 16384
+	max_lights = 1024
+	#禁用动态光照的枪械列表（黑名单），优先级高于 data 与全局配置。
+	#Example: ["tacz:ak47"]
+	blacklist = []
+
+	[gun_light.muzzle_adjust]
+		#开火光照时间增量。默认值：0
+		# Default: 0
+		# Range: -60000 ~ 60000
+		fire_time = 0
+		#开火最大光照等级增量。默认值：0
+		# Default: 0
+		# Range: -15 ~ 15
+		fire_level_max = 0
+		#开火最小光照等级增量。默认值：0
+		# Default: 0
+		# Range: -15 ~ 15
+		fire_level_min = 0
+		#爆炸光照时间增量。默认值：0
+		# Default: 0
+		# Range: -60000 ~ 60000
+		explosion_time = 0
+		#爆炸最大光照等级增量。默认值：0
+		# Default: 0
+		# Range: -15 ~ 15
+		explosion_level_max = 0
+		#爆炸最小光照等级增量。默认值：0
+		# Default: 0
+		# Range: -15 ~ 15
+		explosion_level_min = 0
+		#弹道光照时间增量。默认值：0
+		# Default: 0
+		# Range: -60000 ~ 60000
+		bullet_time = 0
+		#弹道最大光照等级增量。默认值：0
+		# Default: 0
+		# Range: -15 ~ 15
+		bullet_level_max = 0
+		#弹道最小光照等级增量。默认值：0
+		# Default: 0
+		# Range: -15 ~ 15
+		bullet_level_min = 0
+
+	[gun_light.pistol]
+		#开火光照持续时间。0 表示不发光。默认值：0
+		# Default: 0
+		# Range: 0 ~ 60000
+		fire_time = 0
+		#开火瞬间的光照等级。默认值：15
+		# Default: 15
+		# Range: 0 ~ 15
+		fire_level_max = 15
+		#开火光照结束时的光照等级。默认值：0
+		# Default: 0
+		# Range: 0 ~ 15
+		fire_level_min = 0
+		#爆炸光照持续时间。0 表示不发光。默认值：0
+		# Default: 0
+		# Range: 0 ~ 60000
+		explosion_time = 0
+		#爆炸瞬间的光照等级。默认值：15
+		# Default: 15
+		# Range: 0 ~ 15
+		explosion_level_max = 15
+		#爆炸光照结束时的光照等级。默认值：0
+		# Default: 0
+		# Range: 0 ~ 15
+		explosion_level_min = 0
+		#弹道光照持续时间。0 表示不发光。默认值：0
+		# Default: 0
+		# Range: 0 ~ 60000
+		bullet_time = 0
+		#弹道光照初始等级。默认值：15
+		# Default: 15
+		# Range: 0 ~ 15
+		bullet_level_max = 15
+		#弹道光照结束时的光照等级。默认值：0
+		# Default: 0
+		# Range: 0 ~ 15
+		bullet_level_min = 0
+
+	[gun_light.sniper]
+		#开火光照持续时间。0 表示不发光。默认值：0
+		# Default: 0
+		# Range: 0 ~ 60000
+		fire_time = 0
+		#开火瞬间的光照等级。默认值：15
+		# Default: 15
+		# Range: 0 ~ 15
+		fire_level_max = 15
+		#开火光照结束时的光照等级。默认值：0
+		# Default: 0
+		# Range: 0 ~ 15
+		fire_level_min = 0
+		#爆炸光照持续时间。0 表示不发光。默认值：0
+		# Default: 0
+		# Range: 0 ~ 60000
+		explosion_time = 0
+		#爆炸瞬间的光照等级。默认值：15
+		# Default: 15
+		# Range: 0 ~ 15
+		explosion_level_max = 15
+		#爆炸光照结束时的光照等级。默认值：0
+		# Default: 0
+		# Range: 0 ~ 15
+		explosion_level_min = 0
+		#弹道光照持续时间。0 表示不发光。默认值：0
+		# Default: 0
+		# Range: 0 ~ 60000
+		bullet_time = 0
+		#弹道光照初始等级。默认值：15
+		# Default: 15
+		# Range: 0 ~ 15
+		bullet_level_max = 15
+		#弹道光照结束时的光照等级。默认值：0
+		# Default: 0
+		# Range: 0 ~ 15
+		bullet_level_min = 0
+
+	[gun_light.rifle]
+		#开火光照持续时间。0 表示不发光。默认值：0
+		# Default: 0
+		# Range: 0 ~ 60000
+		fire_time = 0
+		#开火瞬间的光照等级。默认值：15
+		# Default: 15
+		# Range: 0 ~ 15
+		fire_level_max = 15
+		#开火光照结束时的光照等级。默认值：0
+		# Default: 0
+		# Range: 0 ~ 15
+		fire_level_min = 0
+		#爆炸光照持续时间。0 表示不发光。默认值：0
+		# Default: 0
+		# Range: 0 ~ 60000
+		explosion_time = 0
+		#爆炸瞬间的光照等级。默认值：15
+		# Default: 15
+		# Range: 0 ~ 15
+		explosion_level_max = 15
+		#爆炸光照结束时的光照等级。默认值：0
+		# Default: 0
+		# Range: 0 ~ 15
+		explosion_level_min = 0
+		#弹道光照持续时间。0 表示不发光。默认值：0
+		# Default: 0
+		# Range: 0 ~ 60000
+		bullet_time = 0
+		#弹道光照初始等级。默认值：15
+		# Default: 15
+		# Range: 0 ~ 15
+		bullet_level_max = 15
+		#弹道光照结束时的光照等级。默认值：0
+		# Default: 0
+		# Range: 0 ~ 15
+		bullet_level_min = 0
+
+	[gun_light.shotgun]
+		#开火光照持续时间。0 表示不发光。默认值：0
+		# Default: 0
+		# Range: 0 ~ 60000
+		fire_time = 0
+		#开火瞬间的光照等级。默认值：15
+		# Default: 15
+		# Range: 0 ~ 15
+		fire_level_max = 15
+		#开火光照结束时的光照等级。默认值：0
+		# Default: 0
+		# Range: 0 ~ 15
+		fire_level_min = 0
+		#爆炸光照持续时间。0 表示不发光。默认值：0
+		# Default: 0
+		# Range: 0 ~ 60000
+		explosion_time = 0
+		#爆炸瞬间的光照等级。默认值：15
+		# Default: 15
+		# Range: 0 ~ 15
+		explosion_level_max = 15
+		#爆炸光照结束时的光照等级。默认值：0
+		# Default: 0
+		# Range: 0 ~ 15
+		explosion_level_min = 0
+		#弹道光照持续时间。0 表示不发光。默认值：0
+		# Default: 0
+		# Range: 0 ~ 60000
+		bullet_time = 0
+		#弹道光照初始等级。默认值：15
+		# Default: 15
+		# Range: 0 ~ 15
+		bullet_level_max = 15
+		#弹道光照结束时的光照等级。默认值：0
+		# Default: 0
+		# Range: 0 ~ 15
+		bullet_level_min = 0
+
+	[gun_light.smg]
+		#开火光照持续时间。0 表示不发光。默认值：0
+		# Default: 0
+		# Range: 0 ~ 60000
+		fire_time = 0
+		#开火瞬间的光照等级。默认值：15
+		# Default: 15
+		# Range: 0 ~ 15
+		fire_level_max = 15
+		#开火光照结束时的光照等级。默认值：0
+		# Default: 0
+		# Range: 0 ~ 15
+		fire_level_min = 0
+		#爆炸光照持续时间。0 表示不发光。默认值：0
+		# Default: 0
+		# Range: 0 ~ 60000
+		explosion_time = 0
+		#爆炸瞬间的光照等级。默认值：15
+		# Default: 15
+		# Range: 0 ~ 15
+		explosion_level_max = 15
+		#爆炸光照结束时的光照等级。默认值：0
+		# Default: 0
+		# Range: 0 ~ 15
+		explosion_level_min = 0
+		#弹道光照持续时间。0 表示不发光。默认值：0
+		# Default: 0
+		# Range: 0 ~ 60000
+		bullet_time = 0
+		#弹道光照初始等级。默认值：15
+		# Default: 15
+		# Range: 0 ~ 15
+		bullet_level_max = 15
+		#弹道光照结束时的光照等级。默认值：0
+		# Default: 0
+		# Range: 0 ~ 15
+		bullet_level_min = 0
+
+	[gun_light.rpg]
+		#开火光照持续时间。0 表示不发光。默认值：0
+		# Default: 0
+		# Range: 0 ~ 60000
+		fire_time = 0
+		#开火瞬间的光照等级。默认值：15
+		# Default: 15
+		# Range: 0 ~ 15
+		fire_level_max = 15
+		#开火光照结束时的光照等级。默认值：0
+		# Default: 0
+		# Range: 0 ~ 15
+		fire_level_min = 0
+		#爆炸光照持续时间。0 表示不发光。默认值：0
+		# Default: 0
+		# Range: 0 ~ 60000
+		explosion_time = 0
+		#爆炸瞬间的光照等级。默认值：15
+		# Default: 15
+		# Range: 0 ~ 15
+		explosion_level_max = 15
+		#爆炸光照结束时的光照等级。默认值：0
+		# Default: 0
+		# Range: 0 ~ 15
+		explosion_level_min = 0
+		#弹道光照持续时间。0 表示不发光。默认值：0
+		# Default: 0
+		# Range: 0 ~ 60000
+		bullet_time = 0
+		#弹道光照初始等级。默认值：15
+		# Default: 15
+		# Range: 0 ~ 15
+		bullet_level_max = 15
+		#弹道光照结束时的光照等级。默认值：0
+		# Default: 0
+		# Range: 0 ~ 15
+		bullet_level_min = 0
+
+	[gun_light.mg]
+		#开火光照持续时间。0 表示不发光。默认值：0
+		# Default: 0
+		# Range: 0 ~ 60000
+		fire_time = 0
+		#开火瞬间的光照等级。默认值：15
+		# Default: 15
+		# Range: 0 ~ 15
+		fire_level_max = 15
+		#开火光照结束时的光照等级。默认值：0
+		# Default: 0
+		# Range: 0 ~ 15
+		fire_level_min = 0
+		#爆炸光照持续时间。0 表示不发光。默认值：0
+		# Default: 0
+		# Range: 0 ~ 60000
+		explosion_time = 0
+		#爆炸瞬间的光照等级。默认值：15
+		# Default: 15
+		# Range: 0 ~ 15
+		explosion_level_max = 15
+		#爆炸光照结束时的光照等级。默认值：0
+		# Default: 0
+		# Range: 0 ~ 15
+		explosion_level_min = 0
+		#弹道光照持续时间。0 表示不发光。默认值：0
+		# Default: 0
+		# Range: 0 ~ 60000
+		bullet_time = 0
+		#弹道光照初始等级。默认值：15
+		# Default: 15
+		# Range: 0 ~ 15
+		bullet_level_max = 15
+		#弹道光照结束时的光照等级。默认值：0
+		# Default: 0
+		# Range: 0 ~ 15
+		bullet_level_min = 0
+
+	[gun_light.dmr]
+		#开火光照持续时间。0 表示不发光。默认值：0
+		# Default: 0
+		# Range: 0 ~ 60000
+		fire_time = 0
+		#开火瞬间的光照等级。默认值：15
+		# Default: 15
+		# Range: 0 ~ 15
+		fire_level_max = 15
+		#开火光照结束时的光照等级。默认值：0
+		# Default: 0
+		# Range: 0 ~ 15
+		fire_level_min = 0
+		#爆炸光照持续时间。0 表示不发光。默认值：0
+		# Default: 0
+		# Range: 0 ~ 60000
+		explosion_time = 0
+		#爆炸瞬间的光照等级。默认值：15
+		# Default: 15
+		# Range: 0 ~ 15
+		explosion_level_max = 15
+		#爆炸光照结束时的光照等级。默认值：0
+		# Default: 0
+		# Range: 0 ~ 15
+		explosion_level_min = 0
+		#弹道光照持续时间。0 表示不发光。默认值：0
+		# Default: 0
+		# Range: 0 ~ 60000
+		bullet_time = 0
+		#弹道光照初始等级。默认值：15
+		# Default: 15
+		# Range: 0 ~ 15
+		bullet_level_max = 15
+		#弹道光照结束时的光照等级。默认值：0
+		# Default: 0
+		# Range: 0 ~ 15
+		bullet_level_min = 0

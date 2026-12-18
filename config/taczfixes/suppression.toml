@@ -1,0 +1,99 @@
+[suppression]
+	#是否启用压制效果（子弹从身边飞过时的屏幕、相机与听觉反馈）。默认值：true
+	enabled = true
+	#是否启用近失弹相机晃动。默认值：true
+	camera_shake_enabled = true
+	#近失弹相机晃动强度倍率。默认值：1.0
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	camera_shake_strength = 1.0
+	#近失弹相机晃动时长。默认值：350
+	# Default: 350
+	# Range: 0 ~ 2000
+	camera_shake_duration_ms = 350
+	#是否启用近失弹听觉影响。默认值：true
+	hearing_enabled = true
+	#近失弹低通滤波强度。默认值：0.5
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	hearing_filter_strength = 0.5
+	#近失弹低通滤波时长。默认值：500
+	# Default: 500
+	# Range: 0 ~ 5000
+	hearing_filter_duration_ms = 500
+	#近失弹耳鸣强度。默认值：0.1
+	# Default: 0.1
+	# Range: 0.0 ~ 1.0
+	hearing_tinnitus_strength = 0.1
+	#近失弹耳鸣时长。默认值：1000
+	# Default: 1000
+	# Range: 0 ~ 10000
+	hearing_tinnitus_duration_ms = 1000
+	#检测子弹范围。默认值：1.5
+	# Default: 1.5
+	# Range: 0.0 ~ 16.0
+	detection_range = 1.5
+	#是否会压制自己。默认值：false
+	include_own_bullets = false
+	#色散强度。默认值：16.0
+	# Default: 16.0
+	# Range: 0.0 ~ 100.0
+	exposure_strength = 16.0
+	#色散持续时长。默认值：450
+	# Default: 450
+	# Range: 0 ~ 10000
+	exposure_duration_ms = 450
+	#模糊强度。默认值：4.0
+	# Default: 4.0
+	# Range: 0.0 ~ 20.0
+	blur_strength = 4.0
+	#模糊范围。默认值：1.5
+	# Default: 1.5
+	# Range: 0.0 ~ 2.0
+	blur_range = 1.5
+	#模糊持续时长。默认值：600
+	# Default: 600
+	# Range: 0 ~ 10000
+	blur_duration_ms = 600
+	#屏幕边缘变暗强度。默认值：0.6
+	# Default: 0.6
+	# Range: 0.0 ~ 2.0
+	darken_strength = 0.6
+	#变暗范围。默认值：1.0
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	darken_range = 1.0
+	#变暗持续时长。默认值：750
+	# Default: 750
+	# Range: 0 ~ 10000
+	darken_duration_ms = 750
+
+	[suppression.heavy_weapons]
+		#sniper/rpg 类型武器子弹的色散强度倍率。默认值：2.0
+		# Default: 2.0
+		# Range: 0.0 ~ 10.0
+		sniper_rpg_exposure_strength_multiplier = 2.0
+		#sniper/rpg 类型武器子弹的色散持续时长倍率。默认值：2.0
+		# Default: 2.0
+		# Range: 0.0 ~ 10.0
+		sniper_rpg_exposure_duration_multiplier = 2.0
+		#sniper/rpg 类型武器子弹的模糊强度倍率。默认值：1.65
+		# Default: 1.65
+		# Range: 0.0 ~ 10.0
+		sniper_rpg_blur_strength_multiplier = 1.65
+		#sniper/rpg 类型武器子弹的模糊持续时长倍率。默认值：1.65
+		# Default: 1.65
+		# Range: 0.0 ~ 10.0
+		sniper_rpg_blur_duration_multiplier = 1.65
+		#sniper/rpg 类型武器子弹的变暗强度倍率。默认值：1.44
+		# Default: 1.44
+		# Range: 0.0 ~ 10.0
+		sniper_rpg_darken_strength_multiplier = 1.44
+		#sniper/rpg 类型武器子弹的变暗持续时长倍率。默认值：1.44
+		# Default: 1.44
+		# Range: 0.0 ~ 10.0
+		sniper_rpg_darken_duration_multiplier = 1.44
+		#sniper/rpg 类型武器子弹的检测子弹范围倍率。默认值：2.0
+		# Default: 2.0
+		# Range: 0.0 ~ 10.0
+		sniper_rpg_detection_range_multiplier = 2.0

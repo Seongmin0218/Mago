@@ -1,0 +1,49 @@
+[compat]
+	#是否让 TaCZ 子弹被机械动力动态结构阻挡。默认值：true
+	#需要 Create 模组。
+	create_contraption_bullet_collision = true
+	#是否允许子弹击碎玻璃后继续飞行。默认值：true
+	bullet_pierce_glass = true
+	#是否在使用非筒状瞄具时禁用镜内放大。默认值：true
+	#需要TaCZ: Arcana模组。
+	disable_arcana_magnification_for_sight = true
+	#滑铲时，应用移动时而非爬行时的腰射散布。默认值：true
+	#需要ParCool模组。
+	parcool_slide_as_move_inaccuracy = true
+	#手持枪械时，是否禁用ParCool蓄力跳跃动画。默认值：true
+	disable_parcool_charge_jump_animation = true
+	#子弹穿透实体后是否失去追踪。默认值：true
+	#需要GunsmithLib模组的追踪功能。
+	disable_tracking_after_penetration = true
+	#开镜是否强制打断疾跑。默认值：true
+	ads_interrupt_sprint = true
+	#持枪时是否阻止冲刺恢复（防止冲刺触发系列滑块颤抖）。默认值：true
+	#需要TaCZ Tweaks模组。
+	prevent_sprint_reengage_when_tilt = true
+	#是否启用猪灵交易TaCZ物品。默认值：true
+	#false：猪灵不再把下界合金锭当作可交易物，原版行为。
+	piglin_barter_enabled = true
+	#禁用实体碰撞箱显示。默认值：false
+	disable_hitboxes = false
+	#禁用切换第三人称视角。默认值：false
+	disable_third_person = false
+	#是否在第三人称中追踪枪械第一人称动画并应用到手臂和头部。默认值：true
+	third_person_animation_tracking = true
+	#是否允许枪械半透明渲染。默认值：false
+	gun_translucent_render = false
+	#不计入枪械弹匣 EMC 的弹药 ID 列表。默认值：["ts:battery_us"]
+	ammo_emc_blacklist = ["ts:battery_us"]
+
+[gun_pack]
+	#主菜单/暂停界面枪包管理按钮的水平偏移（像素）。默认值：0
+	# Default: 0
+	# Range: -400 ~ 400
+	button_offset_x = 0
+	#主菜单/暂停界面枪包管理按钮的垂直偏移（像素）。默认值：0
+	# Default: 0
+	# Range: -400 ~ 400
+	button_offset_y = 0
+	#主菜单/暂停界面枪包管理按钮的尺寸（像素）。默认值：20
+	# Default: 20
+	# Range: 8 ~ 40
+	button_size = 20

@@ -1,0 +1,55 @@
+[block_penetration]
+	#是否允许子弹根据伤害、穿甲能力和方块硬度穿透方块。默认值：true
+	enabled = true
+	#是否使用本模组的穿透预算接管 TaCZ 实体穿透。默认值：true
+	entity_penetration_takeover = true
+	#子弹穿透能力倍率。默认值：0.25
+	# Default: 0.25
+	# Range: 0.01 ~ 2.0
+	penetration_scale = 0.25
+	#穿透能力倍率的随机浮动值。最终倍率在 1.0 上下浮动此值。默认值：0.5
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	penetration_variation = 0.5
+	#穿透预算耗尽时伤害的衰减比例。0.0 不衰减，1.0 衰减至 0。默认值：1.0
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	pierce_damage_reduction = 1.0
+
+	[block_penetration.type_multipliers]
+		#狙击枪穿透类型倍率。默认值：2.0
+		# Default: 2.0
+		# Range: 0.0 ~ 10.0
+		type_sniper_multiplier = 2.0
+		#步枪穿透类型倍率。默认值：1.0
+		# Default: 1.0
+		# Range: 0.0 ~ 10.0
+		type_rifle_multiplier = 1.0
+		#射手步枪穿透类型倍率。默认值：1.5
+		# Default: 1.5
+		# Range: 0.0 ~ 10.0
+		type_dmr_multiplier = 1.5
+		#机枪穿透类型倍率。默认值：1.25
+		# Default: 1.25
+		# Range: 0.0 ~ 10.0
+		type_mg_multiplier = 1.25
+		#霰弹枪穿透类型倍率。默认值：0.5
+		# Default: 0.5
+		# Range: 0.0 ~ 10.0
+		type_shotgun_multiplier = 0.5
+		#冲锋枪穿透类型倍率。默认值：0.5
+		# Default: 0.5
+		# Range: 0.0 ~ 10.0
+		type_smg_multiplier = 0.5
+		#手枪穿透类型倍率。默认值：0.75
+		# Default: 0.75
+		# Range: 0.0 ~ 10.0
+		type_pistol_multiplier = 0.75
+		#火箭筒穿透类型倍率。默认值：2.0
+		# Default: 2.0
+		# Range: 0.0 ~ 10.0
+		type_rpg_multiplier = 2.0
+		#其它枪械穿透类型倍率。默认值：1.0
+		# Default: 1.0
+		# Range: 0.0 ~ 10.0
+		type_other_multiplier = 1.0

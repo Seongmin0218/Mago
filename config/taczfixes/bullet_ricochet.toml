@@ -1,0 +1,35 @@
+[bullet_ricochet]
+	#是否启用跳弹。默认值：true
+	enable = true
+	#跳弹所需的最小入射角。默认值：60
+	# Default: 60.0
+	# Range: 0.0 ~ 90.0
+	min_angle = 60.0
+	#超出此入射角后跳弹概率等同于最大跳弹概率。默认值：90
+	# Default: 90.0
+	# Range: 0.0 ~ 90.0
+	max_angle = 90.0
+	#以跳弹所需的最小入射角撞击方块时发生跳弹的概率。默认值：0
+	# Default: 0.0
+	# Range: 0.0 ~ 1.0
+	chance_min = 0.0
+	#最大跳弹概率。默认值：1
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	chance_max = 1.0
+	#子弹碰撞方块时，会发生跳弹的方块列表。
+	#Example: ["minecraft:mineable/pickaxe"]
+	block_tags = ["minecraft:mineable/pickaxe"]
+	#禁用跳弹的枪械列表。
+	#Example: ["ts:c4"]
+	disabled_guns = ["ts:c4"]
+	#每次跳弹时，反射角的余角与入射角的余角之比的最小值。默认值：0.25
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	reflect_angle_ratio_min = 0.25
+	#每次跳弹时，反射角的余角与入射角的余角之比的最大值。默认值：1.0
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	reflect_angle_ratio_max = 1.0
+	#是否允许子弹在命中方块顶面或底面时发生跳弹。默认值：false
+	top_bottom_enable = false

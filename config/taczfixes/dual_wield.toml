@@ -1,0 +1,49 @@
+[dual_wield]
+	#是否允许所有枪械双持。默认值：false
+	allowOtherGunTypes = false
+	#允许双持的枪械类型列表。默认值：pistol, smg
+	allowedGunTypes = ["pistol", "smg"]
+	#允许双持的枪械列表。
+	allowedGunIds = []
+	#禁用双持的枪械列表。
+	deniedGunIds = ["applied_armorer:niklas_pistol_double_win_win", "eos:elp_13_t3x2", "eos:eos_m_57cw_t2x2", "sfms:inf_x", "sfms:inf_xj", "emxarms:emx_tknife", "sfms:sword_life", "sfms:trident_dea", "sfms:emergency_baton", "sfms:katana", "sfms:tb23", "emx_re:re_kund50_x2", "emx_re:pulsex2", "emx_re:re_umx32_x2", "fmic:shield_pm17"]
+	#双持时的后坐力倍率。默认值：2.0
+	# Default: 2.0
+	# Range: 0.0 ~ 10.0
+	dualWieldRecoilMultiplier = 2.0
+	#双持时的散布倍率。默认值：1.5
+	# Default: 1.5
+	# Range: 0.0 ~ 10.0
+	dualWieldInaccuracyMultiplier = 1.5
+	#单手瞄准时的后坐力倍率。默认值：1.5
+	# Default: 1.5
+	# Range: 0.0 ~ 10.0
+	focusAimRecoilMultiplier = 1.5
+	#单手瞄准时的散布倍率。默认值：1.25
+	# Default: 1.25
+	# Range: 0.0 ~ 10.0
+	focusAimInaccuracyMultiplier = 1.25
+	#左手枪械的坐标偏移。默认值：-0.55
+	# Default: -0.55
+	# Range: -2.0 ~ 0.0
+	leftGunXOffset = -0.55
+	#右手枪械的坐标偏移。默认值：0.15
+	# Default: 0.15
+	# Range: 0.0 ~ 2.0
+	rightGunXOffset = 0.15
+	#双持时手枪向前偏移的距离（格）。默认值：0.05
+	# Default: 0.05
+	# Range: -1.0 ~ 1.0
+	forwardOffsetPistol = 0.05
+	#双持时其它枪械向前偏移的距离（格）。默认值：0.15
+	# Default: 0.15
+	# Range: -1.0 ~ 1.0
+	forwardOffsetOther = 0.15
+	#一把枪的近战冷却进行到该比例后, 另一只手的枪就可以近战。默认值：0.7
+	# Default: 0.7
+	# Range: 0.0 ~ 1.0
+	meleeSwitchPercent = 0.7
+	#双持移动动画预设。默认值：DEFAULT_1
+	#DEFAULT_1 = 当前动画，DEFAULT_2 = left_movement_2 / right_movement_2。
+	#Allowed Values: DEFAULT_1, DEFAULT_2
+	movement_animation = "DEFAULT_1"

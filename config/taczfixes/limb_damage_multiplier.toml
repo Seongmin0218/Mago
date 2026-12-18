@@ -1,0 +1,76 @@
+[limb_damage_multiplier]
+	#是否启用四肢伤害。默认值：true
+	enabled = true
+	#是否在枪械 tooltip 和改装界面属性图表中显示四肢伤害。默认值：true
+	show_in_charts = true
+	#是否启用更好的爬行受击碰撞箱（爬行与游泳共用）。默认值：true
+	crawl_hitbox_enabled = true
+	#是否启用更好的站立碰撞箱：开启后受击判定箱会随玩家面朝方向旋转（判定箱大小与原版一致，玩家非游泳且非爬行时生效）。默认值：false
+	standing_hitbox_enabled = false
+
+	[limb_damage_multiplier.player]
+		#玩家在站立时，碰撞箱低于此高度的部分将视为四肢。默认值：0.8
+		# Default: 0.8
+		# Range: 0.0 ~ 1.0
+		limb_threshold_standing = 0.8
+		#玩家在潜行时，碰撞箱低于此高度的部分将视为四肢。默认值：0.6
+		# Default: 0.6
+		# Range: 0.0 ~ 1.0
+		limb_threshold_sneaking = 0.6
+		#爬行受击碰撞箱前端判定为头部(爆头)的长度，单位为格。默认值：0.5
+		# Default: 0.5
+		# Range: 0.0 ~ 1.8
+		crawl_headshot_length = 0.5
+
+	[limb_damage_multiplier.gun_types]
+		#默认的四肢伤害倍率。默认值：0.6
+		# Default: 0.6
+		# Range: 0.0 ~ 1.0
+		default = 0.6
+		#手枪的默认四肢伤害倍率。默认值：0.55
+		# Default: 0.55
+		# Range: 0.0 ~ 1.0
+		pistol = 0.55
+		#步枪的默认四肢伤害倍率。默认值：0.6
+		# Default: 0.6
+		# Range: 0.0 ~ 1.0
+		rifle = 0.6
+		#狙击枪的默认四肢伤害倍率。默认值：0.72
+		# Default: 0.72
+		# Range: 0.0 ~ 1.0
+		sniper = 0.72
+		#霰弹枪的默认四肢伤害倍率。默认值：0.8
+		# Default: 0.8
+		# Range: 0.0 ~ 1.0
+		shotgun = 0.8
+		#冲锋枪的默认四肢伤害倍率。默认值：0.55
+		# Default: 0.55
+		# Range: 0.0 ~ 1.0
+		smg = 0.55
+		#重型武器的默认四肢伤害倍率。默认值：0.88
+		# Default: 0.88
+		# Range: 0.0 ~ 1.0
+		rpg = 0.88
+		#机枪的默认四肢伤害倍率。默认值：0.64
+		# Default: 0.64
+		# Range: 0.0 ~ 1.0
+		mg = 0.64
+		#射手步枪的默认四肢伤害倍率。默认值：0.68
+		# Default: 0.68
+		# Range: 0.0 ~ 1.0
+		dmr = 0.68
+		#其他类型枪械的默认四肢伤害倍率。默认值：0.6
+		# Default: 0.6
+		# Range: 0.0 ~ 1.0
+		other = 0.6
+
+	[limb_damage_multiplier.mobs]
+		#是否对非玩家实体启用四肢伤害倍率。默认值：true
+		enabled = true
+		#生物的碰撞箱的下半部分按此比例视为四肢。默认值：0.4
+		# Default: 0.4
+		# Range: 0.0 ~ 1.0
+		threshold = 0.4
+		#禁用四肢伤害倍率的实体列表。
+		#Example: ["minecraft:ender_dragon"]
+		excluded = ["minecraft:ender_dragon"]

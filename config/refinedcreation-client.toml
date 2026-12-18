@@ -1,0 +1,7 @@
+#How the Logistics Workbench sorts the network's stock. Left-click the sort button right of
+#its search bar to change it.
+#Allowed Values: QUANTITY, NAME, ID
+workbenchSort = "QUANTITY"
+#Whether the Logistics Workbench sorts its stock in descending order. Right-click the sort
+#button right of its search bar to change it.
+workbenchSortDescending = true

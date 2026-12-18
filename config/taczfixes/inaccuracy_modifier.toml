@@ -1,0 +1,37 @@
+[inaccuracy_modifier]
+	#是否启用连射惩罚。默认值：false
+	enabled = false
+	#每次开火增加的散布比例。默认值：0.03
+	# Default: 0.03
+	# Range: 0.0 ~ 1.0
+	increment = 0.03
+	#每次开火增加的散布。默认值：0.02
+	# Default: 0.02
+	# Range: 0.0 ~ 10.0
+	flat_increment = 0.02
+	#连射惩罚的最大应用次数。默认值：30
+	# Default: 30
+	# Range: 0 ~ 1000
+	max_stacks = 30
+	#枪械 data 声明连射惩罚但省略 cooldown_delay 时使用的毫秒数。默认值：200
+	# Default: 200
+	# Range: 0 ~ 10000
+	decay_delay_ms = 200
+	#回正散布的速度。默认值：0.1
+	# Default: 0.1
+	# Range: 0.0 ~ 1.0
+	decay = 0.1
+	#枪械散布混合状态。可选：false / addend / multiplier / percent。默认值：false
+	#false：保持原逻辑，按优先级只取一个状态。
+	#addend：Σ(所有非 STAND 状态散布) − (N−1)×STAND。
+	#percent：最小散布状态散布 × Σ(其它状态散布/STAND)。
+	#multiplier：最小散布状态散布 × ∏(其它状态散布/STAND)。
+	spread_blend_mode = "false"
+	#默认滞空散布倍率。默认值：1.2
+	# Default: 1.2
+	# Range: 0.0 ~ 10.0
+	jump_default_multiplier = 1.2
+	#默认滞空散布回正速度。默认值：0.2
+	# Default: 0.2
+	# Range: 0.01 ~ 1.0
+	jump_default_speed = 0.2

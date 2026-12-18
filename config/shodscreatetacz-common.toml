@@ -1,0 +1,7 @@
+#Drop a spent casing every time a player fires a round from a TacZ gun.
+#Spent casings can be washed (Create fan, water) back into Empty Brass Casings.
+dropSpentCasings = true
+#Chance, in percent, that a fired round drops its spent casing.
+# Default: 100
+# Range: 0 ~ 100
+dropChance = 100

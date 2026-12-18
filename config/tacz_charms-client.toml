@@ -1,0 +1,14 @@
+#Enable client-side charm physics.
+enablePhysics = true
+#Upper bound for charm physics solver iterations.
+# Default: 8
+# Range: 1 ~ 32
+maxSolverIterations = 8
+#Physics degrades to cheaper stepping below this FPS.
+# Default: 30
+# Range: 1 ~ 240
+lowFpsDegradeThreshold = 30
+#Render debug collision helpers for charm development.
+debugCollision = false
+#Use Accelerated Rendering for baked charm meshes when the acceleratedrendering mod is installed.
+enableAcceleratedRendering = true

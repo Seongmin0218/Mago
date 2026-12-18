@@ -165,3 +165,6 @@ desktop.ini
 # Auto-generated default mod resource packs
 /tacz/tacz_default_gun/
 /tlm_custom_pack/touhou_little_maid-1.0.0/
+
+# WorldEdit generated data
+/config/worldedit/.archive-unpack/

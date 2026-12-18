@@ -1,0 +1,34 @@
+[gun_level]
+	#枪械的等级上限。默认值：500
+	# Default: 500
+	# Range: 1 ~ 10000
+	max_level = 500
+	#升到 x 级所需的枪械经验值 y。
+	#默认值: y = 100 * x ^ 2 + 600 * x - 600
+	xp_formula = "y = 100 * x ^ 2 + 600 * x - 600"
+	#每次用枪械击杀实体获得的枪械经验最小值。默认值：75
+	# Default: 75
+	# Range: 0 ~ 1000000
+	kill_xp_min = 75
+	#每次用枪械击杀实体获得的枪械经验最大值。默认值：125
+	# Default: 125
+	# Range: 0 ~ 1000000
+	kill_xp_max = 125
+	#每掉落 1 点经验, 额外获得的枪械经验最小值。默认值：15
+	# Default: 15
+	# Range: 0 ~ 1000000
+	player_xp_bonus_min = 15
+	#每掉落 1 点经验, 额外获得的枪械经验最大值。默认值：25
+	# Default: 25
+	# Range: 0 ~ 1000000
+	player_xp_bonus_max = 25
+	#是否启用铁砧使用附魔之瓶为枪械增加经验。默认值：true
+	bottle_enabled = true
+	#每瓶附魔之瓶增加的枪械经验值。默认值：500
+	# Default: 500
+	# Range: 1 ~ 1000000
+	bottle_exp_per_bottle = 500
+	#铁砧使用附魔之瓶消耗的玩家经验等级。默认值：1
+	# Default: 1
+	# Range: 0 ~ 100
+	bottle_cost = 1

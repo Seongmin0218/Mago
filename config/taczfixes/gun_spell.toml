@@ -1,0 +1,20 @@
+[gun_spell]
+	#是否允许通过奥术铁砧为枪械注入 Iron's Spells 'n Spellbooks 的法术。
+	#需要 Iron's Spells 'n Spellbooks 模组。默认值：true
+	enabled = true
+	#每把枪械可注入的法术数量。默认值：1
+	# Default: 1
+	# Range: 1 ~ 16
+	count = 1
+	#枪械发动法术后的最小触发冷却(秒); 冷却期间无法再次触发法术。默认值：0.5
+	# Default: 0.5
+	# Range: 0.0 ~ 3600.0
+	cooldown = 0.5
+	#枪械注入法术的法力值消耗倍率。默认值：0.5
+	# Default: 0.5
+	# Range: 0.0 ~ 100.0
+	mana_consume_multiplier = 0.5
+	#枪械注入法术的自身冷却时间倍率。默认值：0.5
+	# Default: 0.5
+	# Range: 0.0 ~ 100.0
+	cooldown_multiplier = 0.5

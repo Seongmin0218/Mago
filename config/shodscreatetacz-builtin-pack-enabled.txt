@@ -1,0 +1,2 @@
+The built-in pack 'Shod Create Style TacZ' was switched on once by Shod's Create and TacZ Bridge.
+Delete this file to have it switched on again at the next launch.

@@ -1,0 +1,59 @@
+[blocking]
+	#是否启用方块阻挡开火。默认值：true
+	enable = true
+	#是否启用实体阻挡。默认值：false
+	entity_enable = false
+	#前方多少格内有方块或实体时开始启用阻挡。默认值：0.6
+	# Default: 0.6
+	# Range: 0.0 ~ 10.0
+	distance_max = 0.6
+	#与前方方块的距离小于等于此数值时，旋转角度/后退为最大值。默认值：0.3
+	# Default: 0.3
+	# Range: 0.0 ~ 10.0
+	distance_min = 0.3
+	#旋转角度最大值。默认值：75.0
+	# Default: 75.0
+	# Range: -360.0 ~ 360.0
+	angle = 75.0
+	#后退格数最大值。默认值：0.125
+	# Default: 0.125
+	# Range: 0.0 ~ 10.0
+	back_off = 0.125
+	#阻挡时模型水平移动格数(负数向左, 正数向右)。默认值：-0.25
+	# Default: -0.25
+	# Range: -10.0 ~ 10.0
+	offset_yaw = -0.25
+	#子弹发射位置偏移倍率。默认值：1.5
+	# Default: 1.5
+	# Range: 0.0 ~ 100.0
+	deflection = 1.5
+	#到障碍距离小于此值时禁止开火。默认值：0.35
+	# Default: 0.35
+	# Range: 0.0 ~ 10.0
+	disable_fire = 0.35
+	#当到前方方块的距离小于此值时禁止开镜。默认值：0.5
+	# Default: 0.5
+	# Range: 0.0 ~ 10.0
+	disable_aiming = 0.5
+	#非双持时非手枪的偏转方向。默认值：180
+	# Default: 180.0
+	# Range: -360.0 ~ 360.0
+	facing = 180.0
+	#非双持时手枪的偏转方向。默认值：90
+	# Default: 90.0
+	# Range: -360.0 ~ 360.0
+	facing_pistol = 90.0
+	#双持时的偏转方向。默认值：90
+	# Default: 90.0
+	# Range: -360.0 ~ 360.0
+	facing_dual_wield = 90.0
+	#子弹偏转角视觉补偿系数上限。默认值：2.50
+	# Default: 2.5
+	# Range: 0.0 ~ 10.0
+	shot_multiplier_max = 2.5
+	#子弹偏转角视觉补偿系数下限。默认值：1.67
+	# Default: 1.67
+	# Range: 0.0 ~ 10.0
+	shot_multiplier_min = 1.67
+	#是否阻止水下开火。默认值：true
+	prevent_shooting_underwater = true

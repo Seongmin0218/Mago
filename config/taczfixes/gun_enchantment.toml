@@ -1,0 +1,356 @@
+[gun_enchantment]
+	#是否启用枪械附魔。默认值：true
+	enabled = true
+	#枪械的附魔能力值。默认值：25
+	# Default: 25
+	# Range: 1 ~ 100
+	enchantment_value = 25
+	#是否允许冲突附魔同时存在。
+	#默认值：true
+	ignore_conflicts = true
+
+	[gun_enchantment.common]
+		#力量：每级提升的子弹伤害倍率。默认值：0.1
+		# Default: 0.1
+		# Range: 0.0 ~ 10.0
+		power_damage_multiplier_per_level = 0.1
+		#亡灵杀手：每级提升的对亡灵生物的子弹伤害倍率。默认值：0.25
+		# Default: 0.25
+		# Range: 0.0 ~ 10.0
+		smite_damage_multiplier_per_level = 0.25
+		#节肢杀手：每级提升的对节肢生物的子弹伤害倍率。默认值：0.25
+		# Default: 0.25
+		# Range: 0.0 ~ 10.0
+		bane_of_arthropods_damage_multiplier_per_level = 0.25
+		#穿刺：每级提升的对水生生物的子弹伤害倍率。默认值：0.25
+		# Default: 0.25
+		# Range: 0.0 ~ 10.0
+		impaling_damage_multiplier_per_level = 0.25
+		#火矢：每级增加的燃烧时间。默认值：20
+		# Default: 20
+		# Range: 0 ~ 1200
+		flame_ignite_ticks_per_level = 20
+		#穿透：每级增加的穿透实体数量。默认值：1
+		# Default: 1
+		# Range: 0 ~ 50
+		pierce_per_level = 1
+		#耐久：每次开火时，每级不消耗子弹的概率。默认值：0.15
+		# Default: 0.15
+		# Range: 0.0 ~ 1.0
+		unbreaking_no_consume_chance_per_level = 0.15
+		#经验修补：每次击杀后补充到弹匣的子弹数量。默认值：1
+		# Default: 1
+		# Range: 0 ~ 64
+		mending_ammo_per_kill = 1
+		#锋利：每级提升的近战伤害。默认值：2
+		# Default: 2.0
+		# Range: 0.0 ~ 100.0
+		sharpness_melee_damage_per_level = 2.0
+		#横扫之刃：每级提升的近战距离倍率。默认值：0.25
+		# Default: 0.25
+		# Range: 0.0 ~ 10.0
+		sweeping_distance_multiplier_per_level = 0.25
+		#火焰附加：每级增加的近战攻击点燃实体时间。默认值：80
+		# Default: 80
+		# Range: 0 ~ 1200
+		fire_aspect_melee_ticks_per_level = 80
+		#快速装填：每级减少的换弹时间。默认值：0.1
+		# Default: 0.1
+		# Range: 0.0 ~ 0.9
+		quick_charge_reload_time_reduction_per_level = 0.1
+		#时运：每级必定爆头的概率。默认值：25
+		# Default: 25.0
+		# Range: 0.0 ~ 100.0
+		fortune_headshot_chance_percent_per_level = 25.0
+
+	[gun_enchantment.punch]
+		#冲击：每级提升的子弹击退倍率。默认值：0.5
+		# Default: 0.5
+		# Range: 0.0 ~ 10.0
+		punch_knockback_multiplier_per_level = 0.5
+		#冲击：每级增加的子弹击退力度。默认值：0.5
+		# Default: 0.5
+		# Range: 0.0 ~ 100.0
+		punch_knockback_flat_per_level = 0.5
+
+	[gun_enchantment.knockback]
+		#击退：每级提升的近战击退倍率。默认值：0.5
+		# Default: 0.5
+		# Range: 0.0 ~ 10.0
+		knockback_melee_multiplier_per_level = 0.5
+		#击退：每级增加的近战击退力度。默认值：2
+		# Default: 2.0
+		# Range: 0.0 ~ 100.0
+		knockback_melee_flat_per_level = 2.0
+
+	[gun_enchantment.channeling]
+		#引雷：冷却时间。默认值：5000
+		# Default: 5000
+		# Range: 0 ~ 600000
+		channeling_cooldown_ms = 5000
+		#引雷：触发概率。默认值：0.3
+		# Default: 0.3
+		# Range: 0.0 ~ 1.0
+		channeling_trigger_chance = 0.3
+		#引雷：是否仅在雷暴天气触发。默认值：false
+		channeling_only_in_thunder = false
+
+	[gun_enchantment.loyalty]
+		#忠诚：每级增加的自动锁定距离，需要GunsmithLib。默认值：80
+		# Default: 80
+		# Range: 0 ~ 10000
+		loyalty_aim_lock_range_per_level = 80
+		#忠诚：每级增加的自动锁定角度，需要GunsmithLib。默认值：5
+		# Default: 5
+		# Range: 0 ~ 1000
+		loyalty_aim_lock_angle_per_level = 5
+
+	[gun_enchantment.multishot]
+		#多重射击：每次触发额外发射的弹丸数量。默认值：2
+		# Default: 2
+		# Range: 1 ~ 10
+		multishot_extra_projectiles = 2
+		#多重射击：每级触发概率。默认值：0.3
+		# Default: 0.3
+		# Range: 0.0 ~ 1.0
+		multishot_trigger_chance_per_level = 0.3
+		#多重射击：额外弹丸的偏转角度。默认值：10
+		# Default: 10.0
+		# Range: 0.0 ~ 45.0
+		multishot_spread_angle = 10.0
+		#多重射击：冷却时间。默认值：200
+		# Default: 200
+		# Range: 0 ~ 600000
+		multishot_cooldown_ms = 200
+
+	[gun_enchantment.riptide]
+		#激流：每级提升的子弹飞行速度倍率。默认值：0.5
+		# Default: 0.5
+		# Range: 0.0 ~ 10.0
+		riptide_speed_multiplier_per_level = 0.5
+		#激流：每级提升的子弹伤害倍率。默认值：0.25
+		# Default: 0.25
+		# Range: 0.0 ~ 10.0
+		riptide_damage_multiplier_per_level = 0.25
+
+	[gun_enchantment.efficiency]
+		#效率：每级提升的射速。默认值：3%
+		# Default: 3.0
+		# Range: 0.0 ~ 100.0
+		efficiency_fire_rate_percent_per_level = 3.0
+		#效率：每级缩减的栓动拉栓时长。默认值：3%
+		# Default: 3.0
+		# Range: 0.0 ~ 90.0
+		efficiency_bolt_time_reduction_percent_per_level = 3.0
+
+	[gun_enchantment.overload]
+		#过载：每级增加的伤害。默认值：50%
+		# Default: 50.0
+		# Range: 0.0 ~ 1000.0
+		overload_damage_percent = 50.0
+
+	[gun_enchantment.annihilation]
+		#湮灭：每级额外造成的虚空伤害。默认值：10%
+		# Default: 10.0
+		# Range: 0.0 ~ 1000.0
+		annihilation_damage_percent_per_level = 10.0
+
+	[gun_enchantment.stability]
+		#稳定：每级降低的后坐力。默认值：15%
+		# Default: 15.0
+		# Range: 0.0 ~ 100.0
+		stability_recoil_reduction_per_level = 15.0
+
+	[gun_enchantment.electromagnetic_coil]
+		#电磁线圈：每级提升的子弹速度。默认值：50%
+		# Default: 50.0
+		# Range: 0.0 ~ 1000.0
+		electromagnetic_coil_speed_percent = 50.0
+		#电磁线圈：每级降低的散布%。默认值：25%
+		# Default: 25.0
+		# Range: 0.0 ~ 100.0
+		electromagnetic_coil_spread_reduction_percent = 25.0
+		#电磁线圈：命中实体触发雷电伤害的概率。默认值：5%
+		# Default: 5.0
+		# Range: 0.0 ~ 100.0
+		electromagnetic_coil_lightning_chance_percent = 5.0
+		#电磁线圈：触发时每级造成的雷电伤害值。默认值：4
+		# Default: 4.0
+		# Range: 0.0 ~ 1000.0
+		electromagnetic_coil_lightning_damage_per_level = 4.0
+
+	[gun_enchantment.neurotoxin]
+		#神经毒素：每级命中时施加缓慢/失明/中毒的概率。默认值：10%
+		# Default: 10.0
+		# Range: 0.0 ~ 100.0
+		neurotoxin_trigger_chance_percent_per_level = 10.0
+		#神经毒素：施加状态效果的时长。默认值：100tick
+		# Default: 100
+		# Range: 1 ~ 12000
+		neurotoxin_duration_ticks = 100
+
+	[gun_enchantment.chain_explosion]
+		#连锁爆破：基础触发概率。默认值：10%
+		# Default: 10.0
+		# Range: 0.0 ~ 100.0
+		chain_explosion_base_chance_percent = 10.0
+		#连锁爆破：每级增加的触发概率。默认值：4%
+		# Default: 4.0
+		# Range: 0.0 ~ 100.0
+		chain_explosion_chance_percent_per_level = 4.0
+		#连锁爆破：爆炸范围的最小值。默认值：0.5
+		# Default: 0.5
+		# Range: 0.0 ~ 100.0
+		chain_explosion_radius_min = 0.5
+		#连锁爆破：爆炸范围每级的最大值。默认值：1
+		# Default: 1.0
+		# Range: 0.0 ~ 100.0
+		chain_explosion_radius_scale_per_level = 1.0
+		#连锁爆破：爆炸伤害的最小值。默认值：5
+		# Default: 5.0
+		# Range: 0.0 ~ 1000.0
+		chain_explosion_damage_base = 5.0
+		#连锁爆破：爆炸伤害每级的最大值。默认值：10
+		# Default: 10.0
+		# Range: 0.0 ~ 1000.0
+		chain_explosion_damage_scale_per_level = 10.0
+
+	[gun_enchantment.preemptive_strike]
+		#先发制人：每级提升的伤害。默认值：25%
+		# Default: 25.0
+		# Range: 0.0 ~ 1000.0
+		preemptive_strike_damage_percent_per_level = 25.0
+
+	[gun_enchantment.collector]
+		#收藏家：每级每个其他附魔增加的子弹伤害。默认值：5%
+		# Default: 5.0
+		# Range: 0.0 ~ 100.0
+		collector_damage_percent_per_level = 5.0
+
+	[gun_enchantment.life_leech]
+		#生命汲取：击杀实体回复生命值的量。默认值：10%
+		# Default: 10.0
+		# Range: 0.0 ~ 100.0
+		life_leech_heal_percent_per_level = 10.0
+
+	[gun_enchantment.sniper_elite]
+		#狙击精英：每级增加的爆头伤害。默认值：25%
+		# Default: 25.0
+		# Range: 0.0 ~ 1000.0
+		sniper_elite_headshot_percent_per_level = 25.0
+
+	[gun_enchantment.smart_scope]
+		#智能瞄具：准星射线检测实体的最大距离。默认值：200
+		# Default: 200.0
+		# Range: 1.0 ~ 1000.0
+		smart_scope_max_distance = 200.0
+
+	[gun_enchantment.deep_learning]
+		#深度学习：枪械每有 1 级经验等级，每级附魔增加的子弹伤害。默认值：0.2%
+		# Default: 0.2
+		# Range: 0.0 ~ 100.0
+		deep_learning_damage_percent_per_gun_level_per_level = 0.2
+
+	[gun_enchantment.equalizer]
+		#众生平等：子弹命中实体时每级触发的概率。默认值：5%
+		# Default: 5.0
+		# Range: 0.0 ~ 100.0
+		equalizer_trigger_chance_percent_per_level = 5.0
+
+	[gun_enchantment.random]
+		#随机：子弹命中实体时每级施加随机原版状态效果的概率。默认值：7%
+		# Default: 7.0
+		# Range: 0.0 ~ 100.0
+		random_effect_chance_percent_per_level = 7.0
+		#随机：状态效果的持续时长。默认值：140tick
+		# Default: 140
+		# Range: 1 ~ 12000
+		random_effect_duration_ticks = 140
+
+	[gun_enchantment.decapitation]
+		#枭首：每级每次爆头累积的伤害加成。默认值：5%
+		# Default: 5.0
+		# Range: 0.0 ~ 100.0
+		decapitation_headshot_bonus_percent_per_level = 5.0
+
+	[gun_enchantment.charge]
+		#冲锋：每级每有 1m/s 移动速度增加的子弹伤害。默认值：1%
+		# Default: 1.0
+		# Range: 0.0 ~ 1000.0
+		charge_damage_percent_per_speed_per_level = 1.0
+
+	[gun_enchantment.double_shot]
+		#双发弹药：每级触发额外子弹的概率。默认值：0.2
+		# Default: 0.2
+		# Range: 0.0 ~ 1.0
+		double_shot_chance_per_level = 0.2
+
+	[gun_enchantment.focused_ammo]
+		#聚能弹药：每级每次穿透的伤害倍率增量。默认值：0.25
+		# Default: 0.25
+		# Range: 0.0 ~ 10.0
+		focused_ammo_damage_mult_per_level = 0.25
+
+	[gun_enchantment.patience]
+		#耐心：未开火多少毫秒后开始累积伤害加成。默认值：500
+		# Default: 500
+		# Range: 0 ~ 100000
+		patience_delay_ms = 500
+		#耐心：每级每 tick 增加的子弹伤害百分比。默认值：0.5%
+		# Default: 0.5
+		# Range: 0.0 ~ 100.0
+		patience_damage_percent_per_tick_per_level = 0.5
+
+	[gun_enchantment.tokonagi]
+		#常凪：冻结 tick 数 = floor(子弹伤害) × 等级 × 此倍率。默认值：1.0
+		# Default: 1.0
+		# Range: 0.0 ~ 10.0
+		tokonagi_ticks_per_damage = 1.0
+
+	[gun_enchantment.poised]
+		#蓄势待发：蓄力时每级减少的受伤百分比。默认值：15
+		# Default: 15.0
+		# Range: 0.0 ~ 100.0
+		poised_damage_reduction_percent_per_level = 15.0
+
+	[gun_enchantment.seal_flare]
+		#封焰时刻：伤害加成 = 过热进度 × 等级 × 此百分比。默认值：21
+		# Default: 21.0
+		# Range: 0.0 ~ 100.0
+		seal_flare_damage_percent_per_heat_per_level = 21.0
+		#封焰时刻：开始降低射速、点燃目标的过热进度阈值(百分比)。默认值：70
+		# Default: 70.0
+		# Range: 0.0 ~ 100.0
+		seal_flare_heat_threshold_percent = 70.0
+		#封焰时刻：过热100%时的射速百分比。默认值：77.5
+		# Default: 77.5
+		# Range: 1.0 ~ 100.0
+		seal_flare_min_fire_rate_percent = 77.5
+		#封焰时刻：过热阈值以上射击点燃目标的时长(tick)。默认值：80
+		# Default: 80
+		# Range: 0 ~ 1200
+		seal_flare_ignite_ticks = 80
+
+	[gun_enchantment.density]
+		#致密：每级降低的子弹初速百分比。默认值：12
+		# Default: 12.0
+		# Range: 0.0 ~ 100.0
+		density_speed_reduction_percent_per_level = 12.0
+		#致密：每级增加的子弹重力。默认值：0.02
+		# Default: 0.02
+		# Range: 0.0 ~ 10.0
+		density_gravity_per_level = 0.02
+		#致密：每级提升的子弹伤害百分比。默认值：16
+		# Default: 16.0
+		# Range: 0.0 ~ 1000.0
+		density_damage_percent_per_level = 16.0
+
+	[gun_enchantment.wind_burst]
+		#风爆：命中实体时触发原版风爆效果的概率(百分比)。默认值：50
+		# Default: 50.0
+		# Range: 0.0 ~ 100.0
+		wind_burst_chance_percent = 50.0
+		#风爆：触发后的冷却时间(毫秒)，按玩家计算。默认值：2000
+		# Default: 2000
+		# Range: 0 ~ 600000
+		wind_burst_cooldown_ms = 2000

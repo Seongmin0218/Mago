@@ -17,3 +17,5 @@
 	top = 0.5
 	#left or right
 	isLeft = false
+	#display the green tooltip
+	displayInfoTooltip = true

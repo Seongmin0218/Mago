@@ -5,13 +5,13 @@
       "forceDisableCrawl": false,
       "firstAidCompat": true,
       "lsoCompat": true,
+      "apothicAttributesCompat": false,
       "cuffedCompat": true,
       "vsCompat": false,
       "sableCompat": false,
       "mtsCompat": true
     },
     "fixes": {
-      "crawlCooldownFix": true,
       "thirdPersonGunRenderingFix": true,
       "attachmentCompatibilityCheckFix": true,
       "disableBulletCulling": true
@@ -46,6 +46,7 @@
       "manualBolting": "DISABLED",
       "disableUnderwater": false,
       "disableWhileRowing": false,
+      "disableWhileMovingProne": false,
       "disableRefitOnAdventure": false
     },
     "behaviour": {
@@ -57,13 +58,12 @@
         "tacz:db_short",
         "tacz:db_long"
       ],
+      "suppressorsHideDeathMessages": false,
       "bulletProtection": false,
       "endermenEvadeBullets": false,
       "infiniteAmmoDisablesConsumption": false
     },
     "crawl": {
-      "pitchUpperLimit": 25.0,
-      "pitchLowerLimit": -10.0,
       "dynamicPitchLimit": false
     }
   },
@@ -130,6 +130,11 @@
       "function": ""
     },
     "capacity": {
+      "addend": 0.0,
+      "multiplier": 1.0,
+      "function": ""
+    },
+    "weight": {
       "addend": 0.0,
       "multiplier": 1.0,
       "function": ""

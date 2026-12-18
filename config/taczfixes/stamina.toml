@@ -1,0 +1,54 @@
+[stamina]
+	#是否启用耐力系统。默认值：false
+	enabled = false
+	#耐力上限的默认值。默认值：100
+	# Default: 100.0
+	# Range: 1.0 ~ 100000.0
+	max_stamina = 100.0
+	#耐力恢复速度的默认值，每秒恢复。默认值：20
+	# Default: 20.0
+	# Range: 0.0 ~ 100000.0
+	recovery_per_second = 20.0
+	#耐力消耗倍率(属性 stamina_consumption 的默认值)。默认值：1.0
+	# Default: 1.0
+	# Range: 0.0 ~ 100000.0
+	consumption_multiplier = 1.0
+	#持续多少毫秒没有消耗耐力后开始恢复。默认值：1000
+	# Default: 1000
+	# Range: 0 ~ 600000
+	recovery_delay_ms = 1000
+	#行走时耐力恢复速度的倍率。默认值：0.5
+	# Default: 0.5
+	# Range: 0.0 ~ 10.0
+	walk_recovery_multiplier = 0.5
+	#每次原版跳跃消耗的耐力。默认值：2
+	# Default: 2.0
+	# Range: 0.0 ~ 100000.0
+	jump_cost = 2.0
+	#使用原版疾跑或游泳时每秒消耗的耐力。默认值：1
+	# Default: 1.0
+	# Range: 0.0 ~ 100000.0
+	sprint_consumption_per_second = 1.0
+	#枪械每 1kg 重量增加的耐力消耗比例。默认值：0.03
+	# Default: 0.03
+	# Range: 0.0 ~ 10.0
+	weight_consumption_per_kg = 0.03
+	#ParCool 消耗耐力时，改为消耗本模组耐力的倍率。默认值：0.05
+	# Default: 0.05
+	# Range: 0.0 ~ 1000.0
+	parcool_consumption_multiplier = 0.05
+	#力竭状态结束所需的耐力值(耐力归零进入力竭, 恢复到该值后结束)。默认值：20
+	# Default: 20.0
+	# Range: 0.0 ~ 100000.0
+	exhaustion_end = 20.0
+	#力竭期间耐力恢复速度的倍率。默认值：2
+	# Default: 2.0
+	# Range: 0.0 ~ 100.0
+	exhaustion_recovery_multiplier = 2.0
+	#ParCool 滑铲开始时消耗的耐力。默认值：10
+	# Default: 10.0
+	# Range: 0.0 ~ 100000.0
+	slide_cost = 10.0
+	#耐力条显示模式。默认值：smart
+	#Allowed Values: ALWAYS, NEVER, SMART
+	bar_mode = "SMART"
